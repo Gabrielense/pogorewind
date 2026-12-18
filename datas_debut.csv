@@ -286,11 +286,11 @@ Número,ID,Nome,Name,Estreia,Brilhante,Sombroso,Sombroso Brilhante,Dinamax,Dinam
 78,0078,Rapidash,Rapidash,06/07/2016,05/11/2018,23/01/2026,25/06/2026,,
 78,0078-00-00-01,Rapidash da Candela,Candela Rapidash,11/05/2023,11/05/2023,,,,
 78,0078-01,Rapidash de Galar,Galarian Rapidash,22/10/2020,11/05/2021,,,,
-79,0079,Slowpoke,Slowpoke,06/07/2016,17/11/2020,12/10/2020,05/08/2026,,
+79,0079,Slowpoke,Slowpoke,06/07/2016,17/11/2020,12/10/2020,05/08/2026,11/01/2027,11/01/2027
 79,0079-00-00-01,Slowpoke Ano-novo,New Year's Slowpoke,31/12/2020,31/12/2020,,,,
 79,0079-00-00-02,Slowpoke Chapéu de detetive,Detective hat Slowpoke,05/10/2023,05/10/2023,,,,
 79,0079-01,Slowpoke de Galar,Galarian Slowpoke,08/06/2021,18/03/2023,,,,
-80,0080,Slowbro,Slowbro,06/07/2016,17/11/2020,12/10/2020,05/08/2026,,
+80,0080,Slowbro,Slowbro,06/07/2016,17/11/2020,12/10/2020,05/08/2026,11/01/2027,11/01/2027
 80,0080-00-00-01,Slowbro Ano-novo,New Year's Slowbro,31/12/2020,31/12/2020,,,,
 80,0080-01,Slowbro de Galar,Galarian Slowbro,08/06/2021,18/03/2023,,,,
 80,0080M,Mega Slowbro,Mega Slowbro,08/06/2021,08/06/2021,,,,
@@ -511,7 +511,7 @@ Número,ID,Nome,Name,Estreia,Brilhante,Sombroso,Sombroso Brilhante,Dinamax,Dinam
 197,0197-00-00-04,Umbreon Explorador,Explorer Umbreon,07/10/2023,07/10/2023,,,,
 197,0197-00-00-05,Umbreon Cachecol de Lua,Night scarf Umbreon,30/05/2024,30/05/2024,,,,
 198,0198,Murkrow,Murkrow,16/02/2017,31/03/2018,18/05/2021,25/03/2023,,
-199,0199,Slowking,Slowking,16/02/2017,17/11/2020,12/10/2020,05/08/2026,,
+199,0199,Slowking,Slowking,16/02/2017,17/11/2020,12/10/2020,05/08/2026,11/01/2027,11/01/2027
 199,0199-00-00-01,Slowking Ano-novo,New Year's Slowking,31/12/2021,31/12/2021,,,,
 199,0199-01,Slowking de Galar,Galarian Slowking,15/10/2021,18/03/2023,,,,
 200,0200,Misdreavus,Misdreavus,16/02/2017,01/12/2018,03/02/2020,,,
@@ -933,6 +933,7 @@ Número,ID,Nome,Name,Estreia,Brilhante,Sombroso,Sombroso Brilhante,Dinamax,Dinam
 477,0477,Dusknoir,Dusknoir,14/11/2018,14/11/2018,17/10/2019,03/03/2026,,
 477,0477-00-00-01,Dusknoir Cempasúchil,Cempasúchil Dusknoir,01/11/2022,01/11/2022,,,,
 478,0478,Froslass,Froslass,31/01/2019,31/01/2019,27/01/2024,,,
+478,0478M,Mega Froslass,Mega Froslass,09/01/2027,09/01/2027,,,,
 479,0479,Rotom,Rotom,17/02/2024,17/02/2024,,,,
 479,0479-00-01,Rotom Lavagem,Wash Rotom,25/07/2020,25/05/2026,,,,
 479,0479-00-02,Rotom Corte,Mow Rotom,01/07/2022,,,,,
@@ -1329,8 +1330,8 @@ Número,ID,Nome,Name,Estreia,Brilhante,Sombroso,Sombroso Brilhante,Dinamax,Dinam
 745,0745-00-01,Lycanroc Diurna,Midday Form Lycanroc,01/03/2022,01/03/2022,,,,
 745,0745-00-02,Lycanroc Noturna,Midnight Form Lycanroc,01/03/2022,01/03/2022,,,,
 745,0745-00-03,Lycanroc Crepúsculo,Dusk Form Lycanroc,06/01/2024,06/01/2024,,,,
-747,0747,Mareanie,Mareanie,27/09/2022,23/05/2024,,,,
-748,0748,Toxapex,Toxapex,27/09/2022,23/05/2024,,,,
+747,0747,Mareanie,Mareanie,27/09/2022,23/05/2024,,,18/01/2027,18/01/2027
+748,0748,Toxapex,Toxapex,27/09/2022,23/05/2024,,,18/01/2027,18/01/2027
 749,0749,Mudbray,Mudbray,29/03/2025,29/03/2025,,,,
 750,0750,Mudsdale,Mudsdale,29/03/2025,29/03/2025,,,,
 751,0751,Dewpider,Dewpider,12/05/2022,04/08/2023,30/04/2026,30/04/2026,,
@@ -1376,11 +1377,11 @@ Número,ID,Nome,Name,Estreia,Brilhante,Sombroso,Sombroso Brilhante,Dinamax,Dinam
 773,0773-00-18,Silvally Voador,Flying Silvally,19/02/2027,19/02/2027,,,,
 774,0774-00-01,Minior Meteoro,Meteor Form Minior,19/10/2026,,,,,
 774,0774-00-02,Minior Núcleo Amarelo,Yellow Core Minior,14/11/2026,,,,,
-774,0774-00-03,Minior Núcleo Azul,Blue Core Minior,,,,,,
+774,0774-00-03,Minior Núcleo Azul,Blue Core Minior,11/12/2026,,,,,
 774,0774-00-04,Minior Núcleo Índigo,Indigo Core Minior,,,,,,
 774,0774-00-05,Minior Núcleo Laranja,Orange Core Minior,,,,,,
 774,0774-00-06,Minior Núcleo Verde,Green Core Minior,19/10/2026,,,,,
-774,0774-00-07,Minior Núcleo Vermelho,Red Core Minior,,,,,,
+774,0774-00-07,Minior Núcleo Vermelho,Red Core Minior,11/12/2026,,,,,
 774,0774-00-08,Minior Núcleo Violeta,Violet Core Minior,,,,,,
 775,0775,Komala,Komala,15/07/2023,07/06/2024,,,,
 776,0776,Turtonator,Turtonator,29/06/2023,29/06/2023,,,,
@@ -1468,8 +1469,8 @@ Número,ID,Nome,Name,Estreia,Brilhante,Sombroso,Sombroso Brilhante,Dinamax,Dinam
 849,0849G,Toxtricity Gigamax,Gigantamax Toxtricity,16/11/2024,16/11/2024,,,,
 850,0850,Sizzlipede,Sizzlipede,26/03/2025,17/03/2026,,,05/10/2026,05/10/2026
 851,0851,Centiskorch,Centiskorch,26/03/2025,17/03/2026,,,05/10/2026,05/10/2026
-852,0852,Clobbopus,Clobbopus,13/12/2025,,,,,
-853,0853,Grapploct,Grapploct,13/12/2025,,,,,
+852,0852,Clobbopus,Clobbopus,13/12/2025,05/01/2027,,,,
+853,0853,Grapploct,Grapploct,13/12/2025,05/01/2027,,,,
 854,0854-00-01,Sinistea Autêntica,Antique Sinistea,03/12/2024,21/10/2025,,,,
 854,0854-00-01-01,Sinistea Autêntica Laço,Bow Antique Sinistea,27/10/2026,27/10/2026,,,,
 854,0854-00-02,Sinistea Falsificada,Phony Sinistea,03/12/2024,21/10/2025,,,,
