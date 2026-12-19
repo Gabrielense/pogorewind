@@ -79,7 +79,10 @@ header .tagline{font-size:1rem;color:var(--text-dim);font-weight:400;margin-top:
 .up-chip .up-sprites img{width:30px;height:30px;object-fit:contain;margin-right:-6px}
 .up-chip .up-more{font-size:0.72rem;color:var(--text-dim);margin-left:10px}
 .up-chip .up-name{color:#ccc;max-width:150px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.ev-src{color:var(--text-dim);font-size:0.82rem;margin-left:4px}
+/* the event the releases came from: once per year when it is the only one, else one heading per event */
+.year-ev{color:var(--text-dim);font-size:0.95rem;font-weight:600}
+.ev-head{color:var(--accent);font-size:0.85rem;font-weight:700;margin:14px 2px 8px;letter-spacing:.2px}
+.ev-head:first-of-type{margin-top:0}
 
 /* Lang toggle */
 .lang-toggle{
@@ -225,15 +228,23 @@ footer{position:relative;z-index:1;text-align:center;padding:28px 20px;color:#44
 let POKEMON_DATA = [];
 let EVENTS_DATA = [];
 const RELEASE_EVENTS = {}; // "id|column" -> event name the date came from (release_events.csv, optional)
+const EVENT_INFO = {};     // English event name -> {pt, type} (event_names.csv, optional)
+function evName(en){const i=EVENT_INFO[en];return lang==="pt"&&i&&i.pt?i.pt:en}
 const DATA_LOADED = loadCSVData();
 
 async function loadCSVData(){
   const base="https://raw.githubusercontent.com/Gabrielense/pogorewind/main/";
-  const [pokeText, eventsText, relText] = await Promise.all([
+  const [pokeText, eventsText, relText, namesText] = await Promise.all([
     fetch(base+"datas_debut.csv").then(r=>r.text()),
     fetch(base+"events.csv").then(r=>r.text()),
-    fetch(base+"release_events.csv").then(r=>r.ok?r.text():"").catch(()=>"")
+    fetch(base+"release_events.csv").then(r=>r.ok?r.text():"").catch(()=>""),
+    fetch(base+"event_names.csv").then(r=>r.ok?r.text():"").catch(()=>"")
   ]);
+  // Event names in Portuguese + type (Event,Evento,Type)
+  for (const line of namesText.split("\n").slice(1)) {
+    const parts = line.trim().split(",");
+    if (parts.length >= 3) EVENT_INFO[parts[0]] = {pt: parts[1], type: parts[2]};
+  }
   // Parse release events (ID,Column,Date,Event) - the event name may contain commas, so split on the first three only
   for (const line of relText.split("\n").slice(1)) {
     const parts = line.trim().split(",");
@@ -506,8 +517,8 @@ function showDate(targetDay,targetMonth){
 
   const app=document.getElementById("app");
   const countEl=document.getElementById("eventCount");
-  // one card per Pokémon per year (regular + shiny on the same day is one release), plus milestones
-  const cardCount=new Set(rawEvents.map(e=>e.year+"|"+e.name)).size;
+  // one card per Pokémon per event per year (regular + shiny together is one release), plus milestones
+  const cardCount=new Set(rawEvents.map(e=>e.year+"|"+e.name+"|"+e.source)).size;
   const totalCount=cardCount+dayMilestones.length;
 
   if(totalCount===0){
@@ -553,16 +564,24 @@ function showDate(targetDay,targetMonth){
   let pokeHtml="";
   const inWord=T("inYear");
   for(const[year,yearEvents]of byYear){
-    pokeHtml+=`<div class="year-section">
-      <div class="year-header"><span class="year-badge">${year}</span></div>`;
-
-    const byName=new Map();
+    // group the releases by the event they came from, then by Pokémon; one event -> shown next to the
+    // year, several -> one heading per event (releases with no known event go last, without heading)
+    const byEvent=new Map();
     for(const ev of yearEvents){
+      const key=evName(ev.source);
+      if(!byEvent.has(key))byEvent.set(key,new Map());
+      const byName=byEvent.get(key);
       if(!byName.has(ev.name))byName.set(ev.name,[]);
       byName.get(ev.name).push(ev);
     }
+    const keys=[...byEvent.keys()].sort((a,b)=>(a==="")-(b===""));
+    const single=keys.length===1;
+    pokeHtml+=`<div class="year-section">
+      <div class="year-header"><span class="year-badge">${year}</span>${single&&keys[0]?`<span class="year-ev">${escapeHtml(keys[0])}</span>`:""}</div>`;
 
-    for(const[name,group]of byName){
+    for(const key of keys){
+    if(!single&&key)pokeHtml+=`<div class="ev-head">${escapeHtml(key)}</div>`;
+    for(const[name,group]of byEvent.get(key)){
       const dexNum=group[0].dexNum;
       const evDate=new Date(group[0].year,targetMonth-1,targetDay);
       const isFuture=evDate>new Date();
@@ -596,9 +615,6 @@ function showDate(targetDay,targetMonth){
         }
         textHtml=`${inWord} ${year}, <strong>${name}</strong> ${tags} ${launched}`;
       }
-      // the event the date came from (release_events.csv), when known
-      const sources=[...new Set(group.map(ev=>ev.source).filter(Boolean))];
-      if(sources.length)textHtml+=` <span class="ev-src">· ${escapeHtml(sources.join(" · "))}</span>`;
 
       pokeHtml+=`<div class="card">
         <div class="dex-num">#${dexNum}</div>
@@ -608,6 +624,7 @@ function showDate(targetDay,targetMonth){
         </div>
         <div class="sprites-row">${spritesHtml}</div>
       </div>`;
+    }
     }
     pokeHtml+="</div>";
   }

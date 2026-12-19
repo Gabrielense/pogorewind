@@ -144,7 +144,7 @@ ID,Column,Date,Event
 0147,Estreia,06/07/2016,Game launch
 0148,Estreia,06/07/2016,Game launch
 0149,Estreia,06/07/2016,Game launch
-0132,Estreia,23/11/2016,Game update
+0132,Estreia,23/11/2016,Ditto discovered
 0172,Estreia,12/12/2016,Johto release
 0173,Estreia,12/12/2016,Johto release
 0174,Estreia,12/12/2016,Johto release
@@ -280,9 +280,9 @@ ID,Column,Date,Event
 0026,Brilhante,09/08/2017,Pokémon GO Park
 0172,Brilhante,09/08/2017,Pokémon GO Park
 0150,Estreia,14/08/2017,Pokémon GO Stadium
-0243,Estreia,31/08/2017,Raid rotation
-0244,Estreia,31/08/2017,Raid rotation
-0245,Estreia,31/08/2017,Raid rotation
+0243,Estreia,31/08/2017,5-Star Raids
+0244,Estreia,31/08/2017,5-Star Raids
+0245,Estreia,31/08/2017,5-Star Raids
 0025-00-00-004,Estreia,20/10/2017,Halloween 2017
 0026-00-00-04,Estreia,20/10/2017,Halloween 2017
 0172-00-00-02,Estreia,20/10/2017,Halloween 2017
@@ -296,7 +296,7 @@ ID,Column,Date,Event
 0356,Brilhante,26/10/2017,Halloween 2017
 0353,Brilhante,31/10/2017,Halloween 2017
 0354,Brilhante,31/10/2017,Halloween 2017
-0250,Estreia,27/11/2017,Raid rotation
+0250,Estreia,27/11/2017,5-Star Raids
 0252,Estreia,08/12/2017,Hoenn release
 0253,Estreia,08/12/2017,Hoenn release
 0254,Estreia,08/12/2017,Hoenn release
@@ -349,7 +349,7 @@ ID,Column,Date,Event
 0359,Brilhante,08/12/2017,Hoenn release
 0359,Estreia,08/12/2017,Hoenn release
 0360,Estreia,08/12/2017,Hoenn release
-0383,Estreia,15/12/2017,Raid rotation
+0383,Estreia,15/12/2017,5-Star Raids
 0172-00-00-03,Estreia,21/12/2017,Holiday 2017
 0225,Estreia,21/12/2017,Holiday 2017
 0270,Estreia,21/12/2017,Holiday 2017
@@ -374,7 +374,7 @@ ID,Column,Date,Event
 0365,Estreia,21/12/2017,Holiday 2017
 0369,Estreia,21/12/2017,Holiday 2017
 0370,Estreia,21/12/2017,Holiday 2017
-0382,Estreia,12/01/2018,Raid rotation
+0382,Estreia,12/01/2018,5-Star Raids
 0293,Estreia,23/01/2018,Hoenn release
 0294,Estreia,23/01/2018,Hoenn release
 0295,Estreia,23/01/2018,Hoenn release
@@ -436,8 +436,8 @@ ID,Column,Date,Event
 0026-00-00-02,Brilhante,26/02/2018,Pokémon Day 2018
 0172-00-00-04,Brilhante,26/02/2018,Pokémon Day 2018
 0172-00-00-04,Estreia,26/02/2018,Pokémon Day 2018
-0249,Brilhante,16/03/2018,Pokémon GO Fest 2017
-0249,Estreia,16/03/2018,Raid rotation
+0249,Brilhante,16/03/2018,5-Star Raids
+0249,Estreia,16/03/2018,5-Star Raids
 0126,Brilhante,22/03/2018,Eggstravaganza 2018
 0175,Brilhante,22/03/2018,Eggstravaganza 2018
 0176,Brilhante,22/03/2018,Eggstravaganza 2018
@@ -449,8 +449,8 @@ ID,Column,Date,Event
 0003,Brilhante,25/03/2018,Bulbasaur Community Day
 0151,Estreia,30/03/2018,A Mythical Discovery
 0198,Brilhante,31/03/2018,April Fools' Day
-0380,Estreia,02/04/2018,Raid rotation
-0381,Estreia,02/04/2018,Raid rotation
+0380,Estreia,02/04/2018,5-Star Raids
+0381,Estreia,02/04/2018,5-Star Raids
 0179,Brilhante,15/04/2018,Mareep Community Day
 0180,Brilhante,15/04/2018,Mareep Community Day
 0181,Brilhante,15/04/2018,Mareep Community Day
@@ -463,7 +463,7 @@ ID,Column,Date,Event
 0004,Brilhante,19/05/2018,Charmander Community Day
 0005,Brilhante,19/05/2018,Charmander Community Day
 0006,Brilhante,19/05/2018,Charmander Community Day
-0250,Brilhante,19/05/2018,Raid rotation
+0250,Brilhante,19/05/2018,5-Star Raids
 0138,Brilhante,24/05/2018,Adventure Week 2018
 0139,Brilhante,24/05/2018,Adventure Week 2018
 0140,Brilhante,24/05/2018,Adventure Week 2018
@@ -477,17 +477,17 @@ ID,Column,Date,Event
 0246,Brilhante,16/06/2018,Larvitar Community Day
 0247,Brilhante,16/06/2018,Larvitar Community Day
 0248,Brilhante,16/06/2018,Larvitar Community Day
-0027-01,Estreia,21/06/2018,Game update
-0028-01,Estreia,21/06/2018,Game update
-0037-01,Estreia,21/06/2018,Game update
-0038-01,Estreia,21/06/2018,Game update
-0052-01,Estreia,21/06/2018,Game update
-0053-01,Estreia,21/06/2018,Game update
-0088-01,Estreia,21/06/2018,Game update
-0089-01,Estreia,21/06/2018,Game update
-0378,Estreia,21/06/2018,Raid rotation
-0019-01,Estreia,23/06/2018,Game update
-0020-01,Estreia,23/06/2018,Game update
+0027-01,Estreia,21/06/2018,Friends and Trading
+0028-01,Estreia,21/06/2018,Friends and Trading
+0037-01,Estreia,21/06/2018,Friends and Trading
+0038-01,Estreia,21/06/2018,Friends and Trading
+0052-01,Estreia,21/06/2018,Friends and Trading
+0053-01,Estreia,21/06/2018,Friends and Trading
+0088-01,Estreia,21/06/2018,Friends and Trading
+0089-01,Estreia,21/06/2018,Friends and Trading
+0378,Estreia,21/06/2018,5-Star Raids
+0019-01,Estreia,23/06/2018,Alolan Rattata in the wild
+0020-01,Estreia,23/06/2018,Alolan Rattata in the wild
 0315,Brilhante,30/06/2018,Pokémon GO Safari Zone Dortmund
 0025-00-00-005,Estreia,05/07/2018,2nd Anniversary
 0026-00-00-05,Estreia,05/07/2018,2nd Anniversary
@@ -511,22 +511,22 @@ ID,Column,Date,Event
 0251,Estreia,14/07/2018,Pokémon GO Fest 2018
 0311,Brilhante,14/07/2018,Pokémon GO Fest 2018
 0312,Brilhante,14/07/2018,Pokémon GO Fest 2018
-0026-01,Estreia,19/07/2018,Raid rotation
-0105-01,Estreia,19/07/2018,Raid rotation
-0379,Estreia,19/07/2018,Raid rotation
+0026-01,Estreia,19/07/2018,3-Star Raids
+0105-01,Estreia,19/07/2018,4-Star Raids
+0379,Estreia,19/07/2018,5-Star Raids
 0145,Brilhante,21/07/2018,Zapdos Raid Day
-0209,Brilhante,01/08/2018,Research rotation
-0210,Brilhante,01/08/2018,Research rotation
-0228,Brilhante,01/08/2018,Research rotation
-0229,Brilhante,01/08/2018,Research rotation
-0327-00-08,Estreia,01/08/2018,Research rotation
+0209,Brilhante,01/08/2018,August 2018 Field Research
+0210,Brilhante,01/08/2018,August 2018 Field Research
+0228,Brilhante,01/08/2018,August 2018 Field Research
+0229,Brilhante,01/08/2018,August 2018 Field Research
+0327-00-08,Estreia,01/08/2018,August 2018 Field Research
 0133,Brilhante,11/08/2018,Eevee Community Day
 0134,Brilhante,11/08/2018,Eevee Community Day
 0135,Brilhante,11/08/2018,Eevee Community Day
 0136,Brilhante,11/08/2018,Eevee Community Day
 0196,Brilhante,11/08/2018,Eevee Community Day
 0197,Brilhante,11/08/2018,Eevee Community Day
-0377,Estreia,16/08/2018,Raid rotation
+0377,Estreia,16/08/2018,5-Star Raids
 0177,Brilhante,20/08/2018,Johto Festival
 0178,Brilhante,20/08/2018,Johto Festival
 0191,Brilhante,20/08/2018,Johto Festival
@@ -535,9 +535,9 @@ ID,Column,Date,Event
 0205,Brilhante,20/08/2018,Johto Festival
 0278,Brilhante,29/08/2018,Pokémon GO Safari Zone Yokosuka
 0279,Brilhante,29/08/2018,Pokémon GO Safari Zone Yokosuka
-0058,Brilhante,01/09/2018,Research rotation
-0059,Brilhante,01/09/2018,Research rotation
-0327-00-03,Estreia,01/09/2018,Research rotation
+0058,Brilhante,01/09/2018,September 2018 Field Research
+0059,Brilhante,01/09/2018,September 2018 Field Research
+0327-00-03,Estreia,01/09/2018,September 2018 Field Research
 0146,Brilhante,08/09/2018,Moltres Raid Day
 0074,Brilhante,13/09/2018,Ultra Bonus Event 2018
 0075,Brilhante,13/09/2018,Ultra Bonus Event 2018
@@ -547,10 +547,10 @@ ID,Column,Date,Event
 0152,Brilhante,22/09/2018,Chikorita Community Day
 0153,Brilhante,22/09/2018,Chikorita Community Day
 0154,Brilhante,22/09/2018,Chikorita Community Day
-0098,Brilhante,01/10/2018,Research rotation
-0099,Brilhante,01/10/2018,Research rotation
-0327-00-01,Estreia,01/10/2018,Research rotation
-0386-00-01,Estreia,01/10/2018,Raid rotation
+0098,Brilhante,01/10/2018,October 2018 Field Research
+0099,Brilhante,01/10/2018,October 2018 Field Research
+0327-00-01,Estreia,01/10/2018,October 2018 Field Research
+0386-00-01,Estreia,01/10/2018,EX Raids
 0025-00-00-006,Brilhante,05/10/2018,Fragment Hat Pikachu
 0025-00-00-006,Estreia,05/10/2018,Fragment Hat Pikachu
 0026-00-00-06,Brilhante,05/10/2018,Fragment Hat Pikachu
@@ -603,14 +603,14 @@ ID,Column,Date,Event
 0435,Estreia,23/10/2018,Halloween 2018
 0442,Estreia,23/10/2018,Halloween 2018
 0487-00-01,Estreia,23/10/2018,Halloween 2018
-0010,Brilhante,01/11/2018,Research rotation
-0011,Brilhante,01/11/2018,Research rotation
-0012,Brilhante,01/11/2018,Research rotation
+0010,Brilhante,01/11/2018,November 2018 Field Research
+0011,Brilhante,01/11/2018,November 2018 Field Research
+0012,Brilhante,01/11/2018,November 2018 Field Research
 0127,Brilhante,01/11/2018,Pokémon GO Safari Zone Tainan
-0290,Estreia,01/11/2018,Research rotation
+0290,Estreia,01/11/2018,November 2018 Field Research
 0291,Estreia,01/11/2018,Pokémon GO Safari Zone Tainan
 0292,Estreia,01/11/2018,Pokémon GO Safari Zone Tainan
-0327-00-07,Estreia,01/11/2018,Research rotation
+0327-00-07,Estreia,01/11/2018,November 2018 Field Research
 0092,Brilhante,03/11/2018,Gengar Raid Day
 0093,Brilhante,03/11/2018,Gengar Raid Day
 0094,Brilhante,03/11/2018,Gengar Raid Day
@@ -645,15 +645,15 @@ ID,Column,Date,Event
 0474,Estreia,14/11/2018,Hatchathon 2018
 0477,Brilhante,14/11/2018,Hatchathon 2018
 0477,Estreia,14/11/2018,Hatchathon 2018
-0808,Estreia,14/11/2018,Game update
+0808,Estreia,14/11/2018,Mystery Box
 0809,Estreia,14/11/2018,Hatchathon 2018
 0081,Brilhante,16/11/2018,Let's Go Celebration
 0082,Brilhante,16/11/2018,Let's Go Celebration
-0488,Estreia,20/11/2018,Raid rotation
+0488,Estreia,20/11/2018,5-Star Raids
 0026-01,Brilhante,23/11/2018,Let's Go Celebration
-0200,Brilhante,01/12/2018,Research rotation
-0327-00-06,Estreia,01/12/2018,Research rotation
-0429,Brilhante,01/12/2018,Research rotation
+0200,Brilhante,01/12/2018,December 2018 Field Research
+0327-00-06,Estreia,01/12/2018,December 2018 Field Research
+0429,Brilhante,01/12/2018,December 2018 Field Research
 0027,Brilhante,06/12/2018,Tottori Festival
 0028,Brilhante,06/12/2018,Tottori Festival
 0025-00-00-001,Brilhante,18/12/2018,Holiday 2018
@@ -677,8 +677,8 @@ ID,Column,Date,Event
 0459,Estreia,18/12/2018,Holiday 2018
 0460,Estreia,18/12/2018,Holiday 2018
 0485,Estreia,18/12/2018,Holiday 2018
-0386-00-02,Estreia,28/12/2018,Raid rotation
-0327-00-05,Estreia,01/01/2019,Research rotation
+0386-00-02,Estreia,28/12/2018,EX Raids
+0327-00-05,Estreia,01/01/2019,January 2019 Field Research
 0158,Brilhante,12/01/2019,Totodile Community Day
 0159,Brilhante,12/01/2019,Totodile Community Day
 0160,Brilhante,12/01/2019,Totodile Community Day
@@ -691,7 +691,7 @@ ID,Column,Date,Event
 0350,Brilhante,19/01/2019,Feebas Limited Research
 0054,Brilhante,25/01/2019,Pokémon GO Safari Zone Porto Alegre
 0055,Brilhante,25/01/2019,Pokémon GO Safari Zone Porto Alegre
-0484,Estreia,29/01/2019,Raid rotation
+0484,Estreia,29/01/2019,5-Star Raids
 0408,Estreia,31/01/2019,Sinnoh release
 0409,Estreia,31/01/2019,Sinnoh release
 0410,Estreia,31/01/2019,Sinnoh release
@@ -710,8 +710,8 @@ ID,Column,Date,Event
 0478,Estreia,31/01/2019,Sinnoh release
 0325,Brilhante,04/02/2019,Lunar New Year 2019
 0326,Brilhante,04/02/2019,Lunar New Year 2019
-0808,Brilhante,05/02/2019,Game update
-0809,Brilhante,05/02/2019,Game update
+0808,Brilhante,05/02/2019,Mystery Box
+0809,Brilhante,05/02/2019,Mystery Box
 0035,Brilhante,13/02/2019,Valentine's Day 2019
 0036,Brilhante,13/02/2019,Valentine's Day 2019
 0124,Brilhante,13/02/2019,Valentine's Day 2019
@@ -730,7 +730,7 @@ ID,Column,Date,Event
 0367,Estreia,23/02/2019,Clamperl Limited Research
 0368,Brilhante,23/02/2019,Clamperl Limited Research
 0368,Estreia,23/02/2019,Clamperl Limited Research
-0235,Estreia,25/02/2019,Game update
+0235,Estreia,25/02/2019,GO Snapshot
 0016,Brilhante,26/02/2019,Pokémon Day 2019
 0017,Brilhante,26/02/2019,Pokémon Day 2019
 0018,Brilhante,26/02/2019,Pokémon Day 2019
@@ -752,8 +752,8 @@ ID,Column,Date,Event
 0196-00-00-01,Estreia,26/02/2019,Pokémon Day 2019
 0197-00-00-01,Brilhante,26/02/2019,Pokémon Day 2019
 0197-00-00-01,Estreia,26/02/2019,Pokémon Day 2019
-0327-00-02,Estreia,01/03/2019,Research rotation
-0483,Estreia,01/03/2019,Raid rotation
+0327-00-02,Estreia,01/03/2019,March 2019 Field Research
+0483,Estreia,01/03/2019,5-Star Raids
 0056,Brilhante,05/03/2019,Battle Showdown 2019
 0057,Brilhante,05/03/2019,Battle Showdown 2019
 0066,Brilhante,05/03/2019,Battle Showdown 2019
@@ -764,7 +764,7 @@ ID,Column,Date,Event
 0252,Brilhante,23/03/2019,Treecko Community Day
 0253,Brilhante,23/03/2019,Treecko Community Day
 0254,Brilhante,23/03/2019,Treecko Community Day
-0386-00-03,Estreia,27/03/2019,Raid rotation
+0386-00-03,Estreia,27/03/2019,EX Raids
 0270,Brilhante,30/03/2019,Lotad Limited Research
 0271,Brilhante,30/03/2019,Lotad Limited Research
 0272,Brilhante,30/03/2019,Lotad Limited Research
@@ -773,7 +773,7 @@ ID,Column,Date,Event
 0026-00-00-03,Brilhante,01/04/2019,April Fools 2019
 0123,Brilhante,02/04/2019,Bug Out 2019
 0212,Brilhante,02/04/2019,Bug Out 2019
-0487-00-02,Estreia,02/04/2019,Raid rotation
+0487-00-02,Estreia,02/04/2019,5-Star Raids
 0371,Brilhante,13/04/2019,Bagon Community Day
 0372,Brilhante,13/04/2019,Bagon Community Day
 0373,Brilhante,13/04/2019,Bagon Community Day
@@ -790,9 +790,9 @@ ID,Column,Date,Event
 0480,Estreia,29/04/2019,Earth Day 2019
 0481,Estreia,29/04/2019,Earth Day 2019
 0482,Estreia,29/04/2019,Earth Day 2019
-0086,Brilhante,01/05/2019,Research rotation
-0087,Brilhante,01/05/2019,Research rotation
-0327-00-04,Estreia,01/05/2019,Research rotation
+0086,Brilhante,01/05/2019,May 2019 Field Research
+0087,Brilhante,01/05/2019,May 2019 Field Research
+0327-00-04,Estreia,01/05/2019,May 2019 Field Research
 0025-00-00-008,Estreia,07/05/2019,Detective Pikachu Celebration
 0026-00-00-08,Estreia,07/05/2019,Detective Pikachu Celebration
 0190,Brilhante,07/05/2019,Detective Pikachu Celebration
@@ -832,7 +832,7 @@ ID,Column,Date,Event
 0257,Brilhante,19/05/2019,Torchic Community Day
 0436,Brilhante,21/05/2019,Extraordinary Raid Week
 0437,Brilhante,21/05/2019,Extraordinary Raid Week
-0488,Brilhante,27/05/2019,Raid rotation
+0488,Brilhante,27/05/2019,5-Star Raids
 0095,Brilhante,04/06/2019,Adventure Week 2019
 0208,Brilhante,04/06/2019,Adventure Week 2019
 0345,Brilhante,04/06/2019,Adventure Week 2019
@@ -863,39 +863,39 @@ ID,Column,Date,Event
 0089-01,Brilhante,28/06/2019,3rd Anniversary
 0103-01,Brilhante,28/06/2019,3rd Anniversary
 0243,Brilhante,29/06/2019,Raikou Raid Day
-0327-00-08,Brilhante,01/07/2019,Research rotation
-0386-00-04,Estreia,01/07/2019,Raid rotation
+0327-00-08,Brilhante,01/07/2019,July 2019 Field Research
+0386-00-04,Estreia,01/07/2019,EX Raids
 0032,Brilhante,04/07/2019,Pokémon GO Fest 2019 Dortmund
 0033,Brilhante,04/07/2019,Pokémon GO Fest 2019 Dortmund
 0034,Brilhante,04/07/2019,Pokémon GO Fest 2019 Dortmund
-0150-00-01,Estreia,10/07/2019,Raid rotation
+0150-00-01,Estreia,10/07/2019,5-Star Raids
 0244,Brilhante,14/07/2019,Entei Raid Day
 0258,Brilhante,21/07/2019,Mudkip Community Day
 0259,Brilhante,21/07/2019,Mudkip Community Day
 0260,Brilhante,21/07/2019,Mudkip Community Day
-0001,Sombroso,22/07/2019,Game update
-0002,Sombroso,22/07/2019,Game update
-0003,Sombroso,22/07/2019,Game update
-0004,Sombroso,22/07/2019,Game update
-0005,Sombroso,22/07/2019,Game update
-0006,Sombroso,22/07/2019,Game update
-0007,Sombroso,22/07/2019,Game update
-0008,Sombroso,22/07/2019,Game update
-0009,Sombroso,22/07/2019,Game update
-0019,Sombroso,22/07/2019,Game update
-0020,Sombroso,22/07/2019,Game update
+0001,Sombroso,22/07/2019,Team GO Rocket first appearance
+0002,Sombroso,22/07/2019,Team GO Rocket first appearance
+0003,Sombroso,22/07/2019,Team GO Rocket first appearance
+0004,Sombroso,22/07/2019,Team GO Rocket first appearance
+0005,Sombroso,22/07/2019,Team GO Rocket first appearance
+0006,Sombroso,22/07/2019,Team GO Rocket first appearance
+0007,Sombroso,22/07/2019,Team GO Rocket first appearance
+0008,Sombroso,22/07/2019,Team GO Rocket first appearance
+0009,Sombroso,22/07/2019,Team GO Rocket first appearance
+0019,Sombroso,22/07/2019,Team GO Rocket first appearance
+0020,Sombroso,22/07/2019,Team GO Rocket first appearance
 0025-00-00-009,Brilhante,22/07/2019,Straw Hat Pikachu
 0025-00-00-009,Estreia,22/07/2019,Straw Hat Pikachu
-0041,Sombroso,22/07/2019,Game update
-0042,Sombroso,22/07/2019,Game update
-0143,Sombroso,22/07/2019,Game update
-0147,Sombroso,22/07/2019,Game update
-0148,Sombroso,22/07/2019,Game update
-0149,Sombroso,22/07/2019,Game update
-0169,Sombroso,22/07/2019,Game update
-0258,Sombroso,22/07/2019,Game update
-0259,Sombroso,22/07/2019,Game update
-0260,Sombroso,22/07/2019,Game update
+0041,Sombroso,22/07/2019,Team GO Rocket first appearance
+0042,Sombroso,22/07/2019,Team GO Rocket first appearance
+0143,Sombroso,22/07/2019,Team GO Rocket first appearance
+0147,Sombroso,22/07/2019,Team GO Rocket first appearance
+0148,Sombroso,22/07/2019,Team GO Rocket first appearance
+0149,Sombroso,22/07/2019,Team GO Rocket first appearance
+0169,Sombroso,22/07/2019,Team GO Rocket first appearance
+0258,Sombroso,22/07/2019,Team GO Rocket first appearance
+0259,Sombroso,22/07/2019,Team GO Rocket first appearance
+0260,Sombroso,22/07/2019,Team GO Rocket first appearance
 0023,Brilhante,25/07/2019,Team GO Rocket Disruption
 0024,Brilhante,25/07/2019,Team GO Rocket Disruption
 0041,Brilhante,25/07/2019,Team GO Rocket Disruption
@@ -905,23 +905,23 @@ ID,Column,Date,Event
 0169,Brilhante,25/07/2019,Team GO Rocket Disruption
 0215,Brilhante,25/07/2019,Team GO Rocket Disruption
 0461,Brilhante,25/07/2019,Team GO Rocket Disruption
-0384,Brilhante,31/07/2019,Raid rotation
-0060,Sombroso,01/08/2019,Team GO Rocket rotation
-0061,Sombroso,01/08/2019,Team GO Rocket rotation
-0062,Sombroso,01/08/2019,Team GO Rocket rotation
-0088,Sombroso,01/08/2019,Team GO Rocket rotation
-0089,Sombroso,01/08/2019,Team GO Rocket rotation
-0096,Sombroso,01/08/2019,Team GO Rocket rotation
-0097,Sombroso,01/08/2019,Team GO Rocket rotation
-0104,Sombroso,01/08/2019,Team GO Rocket rotation
-0105,Sombroso,01/08/2019,Team GO Rocket rotation
-0123,Sombroso,01/08/2019,Team GO Rocket rotation
-0129,Sombroso,01/08/2019,Team GO Rocket rotation
-0130,Sombroso,01/08/2019,Team GO Rocket rotation
-0186,Sombroso,01/08/2019,Team GO Rocket rotation
-0212,Sombroso,01/08/2019,Team GO Rocket rotation
-0228,Sombroso,01/08/2019,Team GO Rocket rotation
-0229,Sombroso,01/08/2019,Team GO Rocket rotation
+0384,Brilhante,31/07/2019,5-Star Raids
+0060,Sombroso,01/08/2019,Team GO Rocket Grunts
+0061,Sombroso,01/08/2019,Team GO Rocket Grunts
+0062,Sombroso,01/08/2019,Team GO Rocket Grunts
+0088,Sombroso,01/08/2019,Team GO Rocket Grunts
+0089,Sombroso,01/08/2019,Team GO Rocket Grunts
+0096,Sombroso,01/08/2019,Team GO Rocket Grunts
+0097,Sombroso,01/08/2019,Team GO Rocket Grunts
+0104,Sombroso,01/08/2019,Team GO Rocket Grunts
+0105,Sombroso,01/08/2019,Team GO Rocket Grunts
+0123,Sombroso,01/08/2019,Team GO Rocket Grunts
+0129,Sombroso,01/08/2019,Team GO Rocket Grunts
+0130,Sombroso,01/08/2019,Team GO Rocket Grunts
+0186,Sombroso,01/08/2019,Team GO Rocket Grunts
+0212,Sombroso,01/08/2019,Team GO Rocket Grunts
+0228,Sombroso,01/08/2019,Team GO Rocket Grunts
+0229,Sombroso,01/08/2019,Team GO Rocket Grunts
 0280,Brilhante,03/08/2019,Ralts Community Day
 0281,Brilhante,03/08/2019,Ralts Community Day
 0282,Brilhante,03/08/2019,Ralts Community Day
@@ -933,10 +933,10 @@ ID,Column,Date,Event
 0062,Brilhante,06/08/2019,Pokémon GO Fest 2019 Yokohama
 0186,Brilhante,06/08/2019,Pokémon GO Fest 2019 Yokohama
 0172-00-00-01,Brilhante,08/08/2019,Pokémon GO Fest 2019 Yokohama
-0280,Sombroso,08/08/2019,Team GO Rocket rotation
-0281,Sombroso,08/08/2019,Team GO Rocket rotation
-0282,Sombroso,08/08/2019,Team GO Rocket rotation
-0475,Sombroso,08/08/2019,Team GO Rocket rotation
+0280,Sombroso,08/08/2019,Team GO Rocket Grunts
+0281,Sombroso,08/08/2019,Team GO Rocket Grunts
+0282,Sombroso,08/08/2019,Team GO Rocket Grunts
+0475,Sombroso,08/08/2019,Team GO Rocket Grunts
 0025-00-00-005,Brilhante,10/08/2019,Pokémon GO Fest 2019 Yokohama
 0026-00-00-05,Brilhante,10/08/2019,Pokémon GO Fest 2019 Yokohama
 0172-00-00-05,Brilhante,10/08/2019,Pokémon GO Fest 2019 Yokohama
@@ -948,34 +948,34 @@ ID,Column,Date,Event
 0161,Brilhante,01/09/2019,Johto Journey
 0162,Brilhante,01/09/2019,Johto Journey
 0207,Brilhante,01/09/2019,Johto Journey
-0309,Brilhante,01/09/2019,Research rotation
-0310,Brilhante,01/09/2019,Research rotation
-0327-00-03,Brilhante,01/09/2019,Research rotation
+0309,Brilhante,01/09/2019,September 2019 Field Research
+0310,Brilhante,01/09/2019,September 2019 Field Research
+0327-00-03,Brilhante,01/09/2019,September 2019 Field Research
 0472,Brilhante,01/09/2019,Johto Journey
 0083,Brilhante,02/09/2019,Johto Journey
 0115,Brilhante,02/09/2019,Johto Journey
 0122,Brilhante,02/09/2019,Johto Journey
 0128,Brilhante,02/09/2019,Johto Journey
-0043,Sombroso,05/09/2019,Team GO Rocket rotation
-0044,Sombroso,05/09/2019,Team GO Rocket rotation
-0045,Sombroso,05/09/2019,Team GO Rocket rotation
-0048,Sombroso,05/09/2019,Team GO Rocket rotation
-0049,Sombroso,05/09/2019,Team GO Rocket rotation
-0054,Sombroso,05/09/2019,Team GO Rocket rotation
-0055,Sombroso,05/09/2019,Team GO Rocket rotation
-0058,Sombroso,05/09/2019,Team GO Rocket rotation
-0059,Sombroso,05/09/2019,Team GO Rocket rotation
-0063,Sombroso,05/09/2019,Team GO Rocket rotation
-0064,Sombroso,05/09/2019,Team GO Rocket rotation
-0065,Sombroso,05/09/2019,Team GO Rocket rotation
-0107,Sombroso,05/09/2019,Team GO Rocket rotation
-0182,Sombroso,05/09/2019,Team GO Rocket rotation
-0246,Sombroso,05/09/2019,Team GO Rocket rotation
-0247,Sombroso,05/09/2019,Team GO Rocket rotation
-0248,Sombroso,05/09/2019,Team GO Rocket rotation
-0387,Sombroso,05/09/2019,Team GO Rocket rotation
-0388,Sombroso,05/09/2019,Team GO Rocket rotation
-0389,Sombroso,05/09/2019,Team GO Rocket rotation
+0043,Sombroso,05/09/2019,Team GO Rocket Grunts
+0044,Sombroso,05/09/2019,Team GO Rocket Grunts
+0045,Sombroso,05/09/2019,Team GO Rocket Grunts
+0048,Sombroso,05/09/2019,Team GO Rocket Grunts
+0049,Sombroso,05/09/2019,Team GO Rocket Grunts
+0054,Sombroso,05/09/2019,Team GO Rocket Grunts
+0055,Sombroso,05/09/2019,Team GO Rocket Grunts
+0058,Sombroso,05/09/2019,Team GO Rocket Grunts
+0059,Sombroso,05/09/2019,Team GO Rocket Grunts
+0063,Sombroso,05/09/2019,Team GO Rocket Grunts
+0064,Sombroso,05/09/2019,Team GO Rocket Grunts
+0065,Sombroso,05/09/2019,Team GO Rocket Grunts
+0107,Sombroso,05/09/2019,Team GO Rocket Grunts
+0182,Sombroso,05/09/2019,Team GO Rocket Grunts
+0246,Sombroso,05/09/2019,Team GO Rocket Grunts
+0247,Sombroso,05/09/2019,Team GO Rocket Grunts
+0248,Sombroso,05/09/2019,Team GO Rocket Grunts
+0387,Sombroso,05/09/2019,Team GO Rocket Grunts
+0388,Sombroso,05/09/2019,Team GO Rocket Grunts
+0389,Sombroso,05/09/2019,Team GO Rocket Grunts
 0387,Brilhante,15/09/2019,Turtwig Community Day
 0388,Brilhante,15/09/2019,Turtwig Community Day
 0389,Brilhante,15/09/2019,Turtwig Community Day
@@ -1036,7 +1036,7 @@ ID,Column,Date,Event
 0635,Estreia,16/09/2019,A Unova Unveiling
 0193,Brilhante,20/09/2019,Pokémon GO Safari Zone Montreal
 0469,Brilhante,20/09/2019,Pokémon GO Safari Zone Montreal
-0487-00-01,Brilhante,23/09/2019,Raid rotation
+0487-00-01,Brilhante,23/09/2019,5-Star Raids
 0335,Brilhante,26/09/2019,World Tourism Day
 0336,Brilhante,26/09/2019,World Tourism Day
 0439,Brilhante,26/09/2019,World Tourism Day
@@ -1092,7 +1092,7 @@ ID,Column,Date,Event
 0378,Brilhante,01/11/2019,A Colossal Discovery
 0379,Brilhante,01/11/2019,A Colossal Discovery
 0486,Estreia,02/11/2019,A Colossal Discovery
-0638,Estreia,04/11/2019,Raid rotation
+0638,Estreia,04/11/2019,5-Star Raids
 0027,Sombroso,07/11/2019,Team GO Rocket Leaders Disruption
 0028,Sombroso,07/11/2019,Team GO Rocket Leaders Disruption
 0052,Brilhante,07/11/2019,Team GO Rocket Leaders Disruption
@@ -1125,7 +1125,7 @@ ID,Column,Date,Event
 0392,Brilhante,16/11/2019,Chimchar Community Day
 0072,Brilhante,19/11/2019,Supereffective Week
 0073,Brilhante,19/11/2019,Supereffective Week
-0639,Estreia,26/11/2019,Raid rotation
+0639,Estreia,26/11/2019,5-Star Raids
 0145,Sombroso,01/12/2019,A Challenging Development
 0412-00-01,Brilhante,05/12/2019,Evolution Event
 0412-00-02,Brilhante,05/12/2019,Evolution Event
@@ -1134,10 +1134,10 @@ ID,Column,Date,Event
 0413-00-02,Brilhante,05/12/2019,Evolution Event
 0413-00-03,Brilhante,05/12/2019,Evolution Event
 0414,Brilhante,05/12/2019,Evolution Event
-0443,Brilhante,16/12/2019,Game update
-0444,Brilhante,16/12/2019,Game update
-0445,Brilhante,16/12/2019,Game update
-0640,Estreia,17/12/2019,Raid rotation
+0443,Brilhante,16/12/2019,Egg pool update
+0444,Brilhante,16/12/2019,Egg pool update
+0445,Brilhante,16/12/2019,Egg pool update
+0640,Estreia,17/12/2019,5-Star Raids
 0025-00-00-011,Brilhante,24/12/2019,Holiday 2019
 0025-00-00-011,Estreia,24/12/2019,Holiday 2019
 0026-00-00-09,Brilhante,24/12/2019,Holiday 2019
@@ -1165,8 +1165,8 @@ ID,Column,Date,Event
 0613,Estreia,24/12/2019,Holiday 2019
 0614,Estreia,24/12/2019,Holiday 2019
 0615,Estreia,24/12/2019,Holiday 2019
-0146,Sombroso,01/01/2020,Team GO Rocket rotation
-0327-00-07,Brilhante,01/01/2020,Research rotation
+0146,Sombroso,01/01/2020,The Take-Over Continues
+0327-00-07,Brilhante,01/01/2020,January 2020 Field Research
 0020-00-00-01,Brilhante,02/01/2020,Hatchathon 2020
 0020-00-00-01,Estreia,02/01/2020,Hatchathon 2020
 0202-00-00-01,Brilhante,02/01/2020,Hatchathon 2020
@@ -1174,7 +1174,7 @@ ID,Column,Date,Event
 0265,Brilhante,02/01/2020,Hatchathon 2020
 0265-00-00-01,Brilhante,02/01/2020,Hatchathon 2020
 0265-00-00-01,Estreia,02/01/2020,Hatchathon 2020
-0485,Brilhante,07/01/2020,Raid rotation
+0485,Brilhante,07/01/2020,5-Star Raids
 0524,Estreia,10/01/2020,Unova release
 0525,Estreia,10/01/2020,Unova release
 0526,Estreia,10/01/2020,Unova release
@@ -1221,34 +1221,34 @@ ID,Column,Date,Event
 0555,Estreia,24/01/2020,Lunar New Year 2020
 0559,Estreia,29/01/2020,GO Battle League: Preseason
 0560,Estreia,29/01/2020,GO Battle League: Preseason
-0243,Sombroso,01/02/2020,Team GO Rocket rotation
-0527,Estreia,01/02/2020,Research rotation
-0528,Estreia,01/02/2020,Research rotation
-0572,Brilhante,02/02/2020,Lunar New Year 2020
+0243,Sombroso,01/02/2020,A Professor’s Work is Never Done
+0527,Estreia,01/02/2020,February 2020 Research Breakthrough
+0528,Estreia,01/02/2020,February 2020 Research Breakthrough
+0572,Brilhante,02/02/2020,Minccino Limited Research
 0572,Estreia,02/02/2020,Minccino Limited Research
-0573,Brilhante,02/02/2020,Lunar New Year 2020
+0573,Brilhante,02/02/2020,Minccino Limited Research
 0573,Estreia,02/02/2020,Minccino Limited Research
-0037,Sombroso,03/02/2020,Team GO Rocket rotation
-0038,Sombroso,03/02/2020,Team GO Rocket rotation
-0102,Sombroso,03/02/2020,Team GO Rocket rotation
-0103,Sombroso,03/02/2020,Team GO Rocket rotation
-0127,Sombroso,03/02/2020,Team GO Rocket rotation
-0127,Sombroso Brilhante,03/02/2020,Team GO Rocket rotation
-0138,Sombroso,03/02/2020,Team GO Rocket rotation
-0139,Sombroso,03/02/2020,Team GO Rocket rotation
-0200,Sombroso,03/02/2020,Team GO Rocket rotation
-0303,Sombroso,03/02/2020,Team GO Rocket rotation
-0303,Sombroso Brilhante,03/02/2020,Team GO Rocket rotation
-0318,Sombroso,03/02/2020,Team GO Rocket rotation
-0319,Sombroso,03/02/2020,Team GO Rocket rotation
-0374,Sombroso,03/02/2020,Team GO Rocket rotation
-0374,Sombroso Brilhante,03/02/2020,Team GO Rocket rotation
-0375,Sombroso,03/02/2020,Team GO Rocket rotation
-0375,Sombroso Brilhante,03/02/2020,Team GO Rocket rotation
-0376,Sombroso,03/02/2020,Team GO Rocket rotation
-0376,Sombroso Brilhante,03/02/2020,Team GO Rocket rotation
-0429,Sombroso,03/02/2020,Team GO Rocket rotation
-0641-00-01,Estreia,04/02/2020,Raid rotation
+0037,Sombroso,03/02/2020,Team GO Rocket Grunts
+0038,Sombroso,03/02/2020,Team GO Rocket Grunts
+0102,Sombroso,03/02/2020,Team GO Rocket Grunts
+0103,Sombroso,03/02/2020,Team GO Rocket Grunts
+0127,Sombroso,03/02/2020,Team GO Rocket Grunts
+0127,Sombroso Brilhante,03/02/2020,Team GO Rocket Grunts
+0138,Sombroso,03/02/2020,Team GO Rocket Grunts
+0139,Sombroso,03/02/2020,Team GO Rocket Grunts
+0200,Sombroso,03/02/2020,Team GO Rocket Grunts
+0303,Sombroso,03/02/2020,Team GO Rocket Grunts
+0303,Sombroso Brilhante,03/02/2020,Team GO Rocket Grunts
+0318,Sombroso,03/02/2020,Team GO Rocket Grunts
+0319,Sombroso,03/02/2020,Team GO Rocket Grunts
+0374,Sombroso,03/02/2020,Team GO Rocket Grunts
+0374,Sombroso Brilhante,03/02/2020,Team GO Rocket Grunts
+0375,Sombroso,03/02/2020,Team GO Rocket Grunts
+0375,Sombroso Brilhante,03/02/2020,Team GO Rocket Grunts
+0376,Sombroso,03/02/2020,Team GO Rocket Grunts
+0376,Sombroso Brilhante,03/02/2020,Team GO Rocket Grunts
+0429,Sombroso,03/02/2020,Team GO Rocket Grunts
+0641-00-01,Estreia,04/02/2020,5-Star Raids
 0447,Brilhante,07/02/2020,Sinnoh Celebration 2020
 0448,Brilhante,07/02/2020,Sinnoh Celebration 2020
 0449,Brilhante,07/02/2020,Sinnoh Celebration 2020
@@ -1281,9 +1281,9 @@ ID,Column,Date,Event
 0033-00-00-01,Estreia,01/03/2020,Pokémon Day 2020
 0094-00-00-01,Brilhante,01/03/2020,Pokémon Day 2020
 0094-00-00-01,Estreia,01/03/2020,Pokémon Day 2020
-0244,Sombroso,01/03/2020,Team GO Rocket rotation
-0327-00-06,Brilhante,01/03/2020,Research rotation
-0642-00-01,Estreia,02/03/2020,Raid rotation
+0244,Sombroso,01/03/2020,The Shadowy Threat Grows
+0327-00-06,Brilhante,01/03/2020,March 2020 Field Research
+0642-00-01,Estreia,02/03/2020,5-Star Raids
 0451,Brilhante,06/03/2020,Team GO Rocket Global Take-over
 0452,Brilhante,06/03/2020,Team GO Rocket Global Take-over
 0491,Brilhante,06/03/2020,Team GO Rocket Global Take-over
@@ -1293,14 +1293,14 @@ ID,Column,Date,Event
 0534,Brilhante,13/03/2020,GO Battle League Season 1 Launch Celebration
 0627,Estreia,13/03/2020,GO Battle League Season 1 Launch Celebration
 0628,Estreia,13/03/2020,GO Battle League Season 1 Launch Celebration
-0638,Brilhante,17/03/2020,Raid rotation
+0638,Brilhante,17/03/2020,5-Star Raids
 0290,Brilhante,20/03/2020,A Drive to Investigate
 0291,Brilhante,20/03/2020,A Drive to Investigate
 0649,Estreia,20/03/2020,A Drive to Investigate
-0216,Brilhante,26/03/2020,Pokémon GO Safari Zone St. Louis
-0217,Brilhante,26/03/2020,Pokémon GO Safari Zone St. Louis
 0025-00-00-014,Brilhante,27/03/2020,Pokémon GO Safari Zone St. Louis
 0025-00-00-014,Estreia,27/03/2020,Pokémon GO Safari Zone St. Louis
+0216,Brilhante,27/03/2020,Pokémon GO Safari Zone St. Louis
+0217,Brilhante,27/03/2020,Pokémon GO Safari Zone St. Louis
 0343,Brilhante,27/03/2020,Psychic Spectacular 2020
 0344,Brilhante,27/03/2020,Psychic Spectacular 2020
 0574,Estreia,27/03/2020,Psychic Spectacular 2020
@@ -1309,7 +1309,7 @@ ID,Column,Date,Event
 0577,Estreia,27/03/2020,Psychic Spectacular 2020
 0578,Estreia,27/03/2020,Psychic Spectacular 2020
 0579,Estreia,27/03/2020,Psychic Spectacular 2020
-0645-00-01,Estreia,31/03/2020,Raid rotation
+0645-00-01,Estreia,31/03/2020,5-Star Raids
 0453,Brilhante,01/04/2020,Tricky Pokémon 2020
 0454,Brilhante,01/04/2020,Tricky Pokémon 2020
 0618,Estreia,01/04/2020,Tricky Pokémon 2020
@@ -1339,12 +1339,12 @@ ID,Column,Date,Event
 0100,Brilhante,08/05/2020,Pokémon GO Safari Zone Philadelphia
 0101,Brilhante,08/05/2020,Pokémon GO Safari Zone Philadelphia
 0206,Brilhante,08/05/2020,Throwback Challenge 2020: Johto
-0640,Brilhante,12/05/2020,Raid rotation
+0640,Brilhante,12/05/2020,5-Star Raids
 0025-00-00-018,Brilhante,15/05/2020,Throwback Challenge 2020: Hoenn
 0025-00-00-018,Estreia,15/05/2020,Throwback Challenge 2020: Hoenn
 0300,Brilhante,15/05/2020,Throwback Challenge 2020: Hoenn
 0301,Brilhante,15/05/2020,Throwback Challenge 2020: Hoenn
-0639,Brilhante,19/05/2020,Raid rotation
+0639,Brilhante,19/05/2020,5-Star Raids
 0025-00-00-019,Brilhante,22/05/2020,Throwback Challenge 2020: Sinnoh
 0025-00-00-019,Estreia,22/05/2020,Throwback Challenge 2020: Sinnoh
 0431,Brilhante,22/05/2020,Throwback Challenge 2020: Sinnoh
@@ -1352,8 +1352,8 @@ ID,Column,Date,Event
 0273,Brilhante,24/05/2020,Seedot Community Day
 0274,Brilhante,24/05/2020,Seedot Community Day
 0275,Brilhante,24/05/2020,Seedot Community Day
-0643,Estreia,26/05/2020,Raid rotation
-0327-00-05,Brilhante,01/06/2020,Research rotation
+0643,Estreia,26/05/2020,5-Star Raids
+0327-00-05,Brilhante,01/06/2020,June 2020 Field Research
 0052-02,Estreia,03/06/2020,Throwback Challenge Champion 2020
 0263-01,Estreia,03/06/2020,Throwback Challenge Champion 2020
 0264-01,Estreia,03/06/2020,Throwback Challenge Champion 2020
@@ -1362,7 +1362,7 @@ ID,Column,Date,Event
 0618-01,Estreia,03/06/2020,Throwback Challenge Champion 2020
 0862,Estreia,03/06/2020,Throwback Challenge Champion 2020
 0863,Estreia,03/06/2020,Throwback Challenge Champion 2020
-0644,Estreia,16/06/2020,Raid rotation
+0644,Estreia,16/06/2020,5-Star Raids
 0083-01,Estreia,17/06/2020,Galarian Farfetch'd Event
 0013,Brilhante,20/06/2020,Weedle Community Day
 0014,Brilhante,20/06/2020,Weedle Community Day
@@ -1376,15 +1376,15 @@ ID,Column,Date,Event
 0521,Brilhante,03/07/2020,4th Anniversary
 0580,Estreia,03/07/2020,4th Anniversary
 0581,Estreia,03/07/2020,4th Anniversary
-0646,Estreia,07/07/2020,Raid rotation
-0023,Sombroso,09/07/2020,Team GO Rocket rotation
-0023,Sombroso Brilhante,09/07/2020,Team GO Rocket rotation
-0024,Sombroso,09/07/2020,Team GO Rocket rotation
-0024,Sombroso Brilhante,09/07/2020,Team GO Rocket rotation
-0109,Sombroso,09/07/2020,Team GO Rocket rotation
-0109,Sombroso Brilhante,09/07/2020,Team GO Rocket rotation
-0110,Sombroso,09/07/2020,Team GO Rocket rotation
-0110,Sombroso Brilhante,09/07/2020,Team GO Rocket rotation
+0646,Estreia,07/07/2020,5-Star Raids
+0023,Sombroso,09/07/2020,Jessie and James debut
+0023,Sombroso Brilhante,09/07/2020,Jessie and James debut
+0024,Sombroso,09/07/2020,Jessie and James debut
+0024,Sombroso Brilhante,09/07/2020,Jessie and James debut
+0109,Sombroso,09/07/2020,Jessie and James debut
+0109,Sombroso Brilhante,09/07/2020,Jessie and James debut
+0110,Sombroso,09/07/2020,Jessie and James debut
+0110,Sombroso Brilhante,09/07/2020,Jessie and James debut
 0029,Sombroso,10/07/2020,Team GO Rocket Event
 0030,Sombroso,10/07/2020,Team GO Rocket Event
 0031,Sombroso,10/07/2020,Team GO Rocket Event
@@ -1454,17 +1454,17 @@ ID,Column,Date,Event
 0587,Estreia,14/08/2020,Unova Week
 0626,Estreia,14/08/2020,Unova Week
 0649,Brilhante,14/08/2020,Unova Week
-0003M,Brilhante,27/08/2020,Game update
-0003M,Estreia,27/08/2020,Game update
-0006M-00-01,Brilhante,27/08/2020,Game update
-0006M-00-01,Estreia,27/08/2020,Game update
-0006M-00-02,Brilhante,27/08/2020,Game update
-0006M-00-02,Estreia,27/08/2020,Game update
-0009M,Brilhante,27/08/2020,Game update
-0009M,Estreia,27/08/2020,Game update
-0015M,Brilhante,27/08/2020,Game update
-0015M,Estreia,27/08/2020,Game update
-0327-00-02,Brilhante,01/09/2020,Research rotation
+0003M,Brilhante,27/08/2020,Mega Evolution
+0003M,Estreia,27/08/2020,Mega Evolution
+0006M-00-01,Brilhante,27/08/2020,Mega Evolution
+0006M-00-01,Estreia,27/08/2020,Mega Evolution
+0006M-00-02,Brilhante,27/08/2020,Mega Evolution
+0006M-00-02,Estreia,27/08/2020,Mega Evolution
+0009M,Brilhante,27/08/2020,Mega Evolution
+0009M,Estreia,27/08/2020,Mega Evolution
+0015M,Brilhante,27/08/2020,Mega Evolution
+0015M,Estreia,27/08/2020,Mega Evolution
+0327-00-02,Brilhante,01/09/2020,September 2020 Field Research
 0165,Brilhante,11/09/2020,Mega Battle Challenge
 0166,Brilhante,11/09/2020,Mega Battle Challenge
 0018M,Brilhante,18/09/2020,Mega Raid Challenge
@@ -1491,7 +1491,7 @@ ID,Column,Date,Event
 0026-00-00-10,Estreia,06/10/2020,Pikachu Spotlight Hour
 0037,Brilhante,09/10/2020,The Seasons Change: Part 1
 0038,Brilhante,09/10/2020,The Seasons Change: Part 1
-0487-00-02,Brilhante,09/10/2020,Raid rotation
+0487-00-02,Brilhante,09/10/2020,5-Star Raids
 0585-00-01,Estreia,09/10/2020,The Seasons Change: Part 1
 0586-00-01,Estreia,09/10/2020,The Seasons Change: Part 1
 0050,Sombroso,12/10/2020,The Seasons Change: Part 2
@@ -1533,7 +1533,7 @@ ID,Column,Date,Event
 0442,Brilhante,23/10/2020,Halloween 2020
 0562-01,Estreia,23/10/2020,Halloween 2020
 0867,Estreia,23/10/2020,Halloween 2020
-0327-00-04,Brilhante,01/11/2020,Research rotation
+0327-00-04,Brilhante,01/11/2020,November 2020 Field Research
 0597,Brilhante,07/11/2020,Pokémon GO Special Weekend November 2020
 0598,Brilhante,07/11/2020,Pokémon GO Special Weekend November 2020
 0079,Brilhante,17/11/2020,Pokémon HOME Event
@@ -1545,8 +1545,8 @@ ID,Column,Date,Event
 0025-00-02-01,Brilhante,30/11/2020,GO Battle League: Season 6
 0677,Estreia,30/11/2020,Kalos release
 0678,Estreia,30/11/2020,Kalos release
-0460M,Brilhante,01/12/2020,Raid rotation
-0460M,Estreia,01/12/2020,Raid rotation
+0460M,Brilhante,01/12/2020,Mega Raids
+0460M,Estreia,01/12/2020,Mega Raids
 0585-00-02,Estreia,01/12/2020,Season of Celebration
 0585-00-03,Estreia,01/12/2020,Season of Celebration
 0586-00-02,Estreia,01/12/2020,Season of Celebration
@@ -1610,8 +1610,8 @@ ID,Column,Date,Event
 0593,Estreia,11/01/2021,GO Battle League: Season 6
 0418,Brilhante,12/01/2021,Sinnoh Celebration Event
 0419,Brilhante,12/01/2021,Sinnoh Celebration Event
-0181M,Brilhante,19/01/2021,Raid rotation
-0181M,Estreia,19/01/2021,Raid rotation
+0181M,Brilhante,19/01/2021,Mega Raids
+0181M,Estreia,19/01/2021,Mega Raids
 0241,Brilhante,26/01/2021,Johto Celebration Event
 0142,Sombroso Brilhante,02/02/2021,Team GO Rocket Celebration
 0220,Sombroso,02/02/2021,Team GO Rocket Celebration
@@ -1655,7 +1655,7 @@ ID,Column,Date,Event
 0663,Brilhante,06/03/2021,Fletchling Community Day
 0299,Brilhante,09/03/2021,Searching for Legends
 0476,Brilhante,09/03/2021,Searching for Legends
-0642-00-01,Brilhante,11/03/2021,Raid rotation
+0642-00-01,Brilhante,11/03/2021,5-Star Raids
 0310M,Brilhante,16/03/2021,Charge Up
 0310M,Estreia,16/03/2021,Charge Up
 0602,Estreia,16/03/2021,Charge Up
@@ -1663,7 +1663,7 @@ ID,Column,Date,Event
 0604,Estreia,16/03/2021,Charge Up
 0642-00-02,Estreia,16/03/2021,Charge Up
 0351-00-02,Brilhante,24/03/2021,Weather Week 2021
-0641-00-02,Estreia,30/03/2021,Raid rotation
+0641-00-02,Estreia,30/03/2021,5-Star Raids
 0190,Sombroso,01/04/2021,Tricky Pokémon 2021
 0424,Sombroso,01/04/2021,Tricky Pokémon 2021
 0113-00-00-01,Brilhante,04/04/2021,Spring into Spring 2021
@@ -1797,9 +1797,9 @@ ID,Column,Date,Event
 0720-00-01,Estreia,05/09/2021,Hoopa's Arrival
 0686,Estreia,08/09/2021,Psychic Spectacular 2021
 0687,Estreia,08/09/2021,Psychic Spectacular 2021
-0480,Brilhante,14/09/2021,Raid rotation
-0481,Brilhante,14/09/2021,Raid rotation
-0482,Brilhante,14/09/2021,Raid rotation
+0480,Brilhante,14/09/2021,5-Star Raids
+0481,Brilhante,14/09/2021,5-Star Raids
+0482,Brilhante,14/09/2021,5-Star Raids
 0501,Brilhante,19/09/2021,Oshawott Community Day
 0502,Brilhante,19/09/2021,Oshawott Community Day
 0503,Brilhante,19/09/2021,Oshawott Community Day
@@ -1821,7 +1821,7 @@ ID,Column,Date,Event
 0676-00-07,Estreia,21/09/2021,Fashion Week 2021
 0676-00-08,Estreia,21/09/2021,Fashion Week 2021
 0523,Brilhante,28/09/2021,Fashion Week 2021
-0649-00-02,Estreia,01/10/2021,Raid rotation
+0649-00-02,Estreia,01/10/2021,5-Star Raids
 0893,Estreia,01/10/2021,Secrets of the Jungle Event 2021
 0025-00-00-029,Brilhante,15/10/2021,Halloween 2021
 0025-00-00-029,Estreia,15/10/2021,Halloween 2021
@@ -1894,7 +1894,7 @@ ID,Column,Date,Event
 0142M,Estreia,07/01/2022,Mountains of Power
 0218,Brilhante,07/01/2022,Mountains of Power
 0219,Brilhante,07/01/2022,Mountains of Power
-0649-00-03,Estreia,15/01/2022,Raid rotation
+0649-00-03,Estreia,15/01/2022,5-Star Raids
 0694,Estreia,19/01/2022,Power Plant
 0695,Estreia,19/01/2022,Power Plant
 0060,Sombroso Brilhante,24/01/2022,Team GO Rocket Strikes
@@ -1944,9 +1944,9 @@ ID,Column,Date,Event
 0188,Brilhante,12/02/2022,Hoppip Community Day
 0189,Brilhante,12/02/2022,Hoppip Community Day
 0101-01,Estreia,18/02/2022,GO Tour Poké Ball Prep Rally
-0386-00-02,Brilhante,19/02/2022,Raid rotation
-0386-00-03,Brilhante,22/02/2022,Raid rotation
-0386-00-04,Brilhante,25/02/2022,Raid rotation
+0386-00-02,Brilhante,19/02/2022,5-Star Raids
+0386-00-03,Brilhante,22/02/2022,5-Star Raids
+0386-00-04,Brilhante,25/02/2022,5-Star Raids
 0201-00-10,Brilhante,26/02/2022,Pokémon GO Tour: Johto
 0203,Brilhante,26/02/2022,Pokémon GO Tour: Johto
 0222,Brilhante,26/02/2022,Pokémon GO Tour: Johto
@@ -1974,15 +1974,15 @@ ID,Column,Date,Event
 0732,Estreia,01/03/2022,Season of Alola
 0733,Estreia,01/03/2022,Season of Alola
 0734,Brilhante,01/03/2022,Welcome to Alola
-0734,Estreia,01/03/2022,Season of Alola
+0734,Estreia,01/03/2022,Welcome to Alola
 0735,Brilhante,01/03/2022,Welcome to Alola
-0735,Estreia,01/03/2022,Season of Alola
+0735,Estreia,01/03/2022,Welcome to Alola
 0744,Brilhante,01/03/2022,Welcome to Alola
-0744,Estreia,01/03/2022,Season of Alola
+0744,Estreia,01/03/2022,Welcome to Alola
 0745-00-01,Brilhante,01/03/2022,Welcome to Alola
-0745-00-01,Estreia,01/03/2022,Season of Alola
+0745-00-01,Estreia,01/03/2022,Welcome to Alola
 0745-00-02,Brilhante,01/03/2022,Welcome to Alola
-0745-00-02,Estreia,01/03/2022,Season of Alola
+0745-00-02,Estreia,01/03/2022,Welcome to Alola
 0764,Estreia,01/03/2022,Season of Alola
 0782,Estreia,01/03/2022,Season of Alola
 0783,Estreia,01/03/2022,Season of Alola
@@ -2016,7 +2016,7 @@ ID,Column,Date,Event
 0380,Sombroso,03/04/2022,All-Hands Rocket Retreat
 0757,Estreia,03/04/2022,All-Hands Rocket Retreat
 0758,Estreia,03/04/2022,All-Hands Rocket Retreat
-0642-00-02,Brilhante,05/04/2022,Raid rotation
+0642-00-02,Brilhante,05/04/2022,5-Star Raids
 0176-00-00-01,Brilhante,12/04/2022,Spring into Spring 2022
 0176-00-00-01,Estreia,12/04/2022,Spring into Spring 2022
 0428-00-00-01,Brilhante,12/04/2022,Spring into Spring 2022
@@ -2033,7 +2033,7 @@ ID,Column,Date,Event
 0759,Estreia,23/04/2022,Stufful Community Day
 0760,Brilhante,23/04/2022,Stufful Community Day
 0760,Estreia,23/04/2022,Stufful Community Day
-0645-00-02,Brilhante,26/04/2022,Raid rotation
+0645-00-02,Brilhante,26/04/2022,5-Star Raids
 0115M,Brilhante,29/04/2022,A Mega Moment
 0115M,Estreia,29/04/2022,A Mega Moment
 0025-00-00-031,Brilhante,03/05/2022,Pokémon Air Adventures 2022
@@ -2042,7 +2042,7 @@ ID,Column,Date,Event
 0380M,Estreia,03/05/2022,Pokémon Air Adventures 2022
 0381M,Brilhante,03/05/2022,Pokémon Air Adventures 2022
 0381M,Estreia,03/05/2022,Pokémon Air Adventures 2022
-0788,Estreia,10/05/2022,Raid rotation
+0788,Estreia,10/05/2022,5-Star Raids
 0131-00-00-01,Brilhante,12/05/2022,Water Festival 2022
 0131-00-00-01,Estreia,12/05/2022,Water Festival 2022
 0688,Brilhante,12/05/2022,Water Festival 2022
@@ -2132,9 +2132,9 @@ ID,Column,Date,Event
 0515,Brilhante,22/07/2022,Pokémon GO Fest 2022 Seattle
 0516,Brilhante,22/07/2022,Pokémon GO Fest 2022 Seattle
 0794,Estreia,22/07/2022,Pokémon GO Fest 2022 Seattle
-0144-01,Estreia,25/07/2022,Game update
-0145-01,Estreia,25/07/2022,Game update
-0146-01,Estreia,25/07/2022,Game update
+0144-01,Estreia,25/07/2022,Daily Adventure Incense
+0145-01,Estreia,25/07/2022,Daily Adventure Incense
+0146-01,Estreia,25/07/2022,Daily Adventure Incense
 0058-01,Estreia,27/07/2022,Hisuian Discoveries
 0059-01,Estreia,27/07/2022,Hisuian Discoveries
 0211-01,Estreia,27/07/2022,Hisuian Discoveries
@@ -2143,7 +2143,6 @@ ID,Column,Date,Event
 0904,Estreia,27/07/2022,Hisuian Discoveries
 0628-01,Brilhante,31/07/2022,Hisuian Discoveries Raid Day
 0628-01,Estreia,31/07/2022,Hisuian Discoveries Raid Day
-0201-00-27,Brilhante,04/08/2022,Pokémon GO Fest 2023: Osaka
 0511,Brilhante,05/08/2022,Pokémon GO Fest 2022 Sapporo
 0512,Brilhante,05/08/2022,Pokémon GO Fest 2022 Sapporo
 0684,Brilhante,05/08/2022,Pokémon GO Fest 2022 Sapporo
@@ -2175,14 +2174,14 @@ ID,Column,Date,Event
 0065M,Estreia,06/09/2022,Psychic Spectacular 2022
 0605,Brilhante,06/09/2022,Psychic Spectacular 2022
 0606,Brilhante,06/09/2022,Psychic Spectacular 2022
-0797,Estreia,13/09/2022,Raid rotation
-0798,Estreia,13/09/2022,Raid rotation
+0797,Estreia,13/09/2022,5-Star Raids
+0798,Estreia,13/09/2022,5-Star Raids
 0306M,Brilhante,16/09/2022,Test Your Mettle
 0306M,Estreia,16/09/2022,Test Your Mettle
 0777,Estreia,16/09/2022,Test Your Mettle
+0201-00-25,Brilhante,23/09/2022,Pokémon GO Safari Zone Goyang
 0682,Brilhante,23/09/2022,Pokémon GO Safari Zone Goyang
 0683,Brilhante,23/09/2022,Pokémon GO Safari Zone Goyang
-0201-00-25,Brilhante,26/09/2022,Pokémon GO Safari Zone Goyang
 0050-00-00-01,Brilhante,27/09/2022,Fashion Week 2022
 0050-00-00-01,Estreia,27/09/2022,Fashion Week 2022
 0051-00-00-01,Brilhante,27/09/2022,Fashion Week 2022
@@ -2204,9 +2203,9 @@ ID,Column,Date,Event
 0717,Brilhante,27/09/2022,Fashion Week 2022
 0747,Estreia,27/09/2022,Fashion Week 2022
 0748,Estreia,27/09/2022,Fashion Week 2022
-0292,Brilhante,01/10/2022,Research rotation
+0292,Brilhante,01/10/2022,October 2022 Research Breakthrough
 0790,Estreia,05/10/2022,Evolving Stars
-0716,Brilhante,08/10/2022,Raid rotation
+0716,Brilhante,08/10/2022,5-Star Raids
 0755,Estreia,14/10/2022,Festival of Lights 2022
 0756,Estreia,14/10/2022,Festival of Lights 2022
 0607,Brilhante,15/10/2022,Litwick Community Day
@@ -2228,8 +2227,6 @@ ID,Column,Date,Event
 0037-00-00-01,Estreia,27/10/2022,Halloween 2022
 0038-00-00-01,Brilhante,27/10/2022,Halloween 2022
 0038-00-00-01,Estreia,27/10/2022,Halloween 2022
-0038-00-00-01,Sombroso,27/10/2022,Halloween 2022
-0038-00-00-01,Sombroso Brilhante,27/10/2022,Halloween 2022
 0094-00-00-03,Brilhante,27/10/2022,Halloween 2022
 0094-00-00-03,Estreia,27/10/2022,Halloween 2022
 0710-00-01,Brilhante,27/10/2022,Halloween 2022
@@ -2264,7 +2261,7 @@ ID,Column,Date,Event
 0356-00-00-01,Estreia,01/11/2022,Día de Muertos 2022
 0477-00-00-01,Brilhante,01/11/2022,Día de Muertos 2022
 0477-00-00-01,Estreia,01/11/2022,Día de Muertos 2022
-0799,Estreia,08/11/2022,Raid rotation
+0799,Estreia,08/11/2022,5-Star Raids
 0446,Brilhante,09/11/2022,Greedy Gluttons
 0901,Brilhante,12/11/2022,Teddiursa Community Day
 0901,Estreia,12/11/2022,Teddiursa Community Day
@@ -2294,10 +2291,10 @@ ID,Column,Date,Event
 0510,Brilhante,18/11/2022,Pokémon GO Safari Zone Singapore
 0791,Estreia,23/11/2022,Astral Eclipse
 0792,Estreia,23/11/2022,Astral Eclipse
-0122-01,Brilhante,01/12/2022,Season 9: Mythical Wishes
-0351-00-03,Brilhante,01/12/2022,Season 9: Mythical Wishes
-0351-00-04,Brilhante,01/12/2022,Season 9: Mythical Wishes
-0866,Brilhante,01/12/2022,Season 9: Mythical Wishes
+0122-01,Brilhante,01/12/2022,Mythical Wishes
+0351-00-03,Brilhante,01/12/2022,Mythical Wishes
+0351-00-04,Brilhante,01/12/2022,Mythical Wishes
+0866,Brilhante,01/12/2022,Mythical Wishes
 0254M,Brilhante,03/12/2022,Hoenn Mega Raid Day
 0254M,Estreia,03/12/2022,Hoenn Mega Raid Day
 0257M,Brilhante,03/12/2022,Hoenn Mega Raid Day
@@ -2309,26 +2306,26 @@ ID,Column,Date,Event
 0647,Estreia,10/12/2022,Something Extraordinary
 0362M,Brilhante,15/12/2022,Holiday 2022
 0362M,Estreia,15/12/2022,Holiday 2022
-0664,Estreia,15/12/2022,Game update
-0665,Estreia,15/12/2022,Holiday 2022
-0666-00-01,Estreia,15/12/2022,Game update
-0666-00-02,Estreia,15/12/2022,Game update
-0666-00-03,Estreia,15/12/2022,Game update
-0666-00-04,Estreia,15/12/2022,Game update
-0666-00-05,Estreia,15/12/2022,Game update
-0666-00-06,Estreia,15/12/2022,Game update
-0666-00-07,Estreia,15/12/2022,Game update
-0666-00-08,Estreia,15/12/2022,Game update
-0666-00-09,Estreia,15/12/2022,Game update
-0666-00-10,Estreia,15/12/2022,Game update
-0666-00-11,Estreia,15/12/2022,Game update
-0666-00-12,Estreia,15/12/2022,Game update
-0666-00-13,Estreia,15/12/2022,Game update
-0666-00-14,Estreia,15/12/2022,Game update
-0666-00-15,Estreia,15/12/2022,Game update
-0666-00-16,Estreia,15/12/2022,Game update
-0666-00-17,Estreia,15/12/2022,Game update
-0666-00-18,Estreia,15/12/2022,Game update
+0664,Estreia,15/12/2022,Postcard Book
+0665,Estreia,15/12/2022,Postcard Book
+0666-00-01,Estreia,15/12/2022,Postcard Book
+0666-00-02,Estreia,15/12/2022,Postcard Book
+0666-00-03,Estreia,15/12/2022,Postcard Book
+0666-00-04,Estreia,15/12/2022,Postcard Book
+0666-00-05,Estreia,15/12/2022,Postcard Book
+0666-00-06,Estreia,15/12/2022,Postcard Book
+0666-00-07,Estreia,15/12/2022,Postcard Book
+0666-00-08,Estreia,15/12/2022,Postcard Book
+0666-00-09,Estreia,15/12/2022,Postcard Book
+0666-00-10,Estreia,15/12/2022,Postcard Book
+0666-00-11,Estreia,15/12/2022,Postcard Book
+0666-00-12,Estreia,15/12/2022,Postcard Book
+0666-00-13,Estreia,15/12/2022,Postcard Book
+0666-00-14,Estreia,15/12/2022,Postcard Book
+0666-00-15,Estreia,15/12/2022,Postcard Book
+0666-00-16,Estreia,15/12/2022,Postcard Book
+0666-00-17,Estreia,15/12/2022,Postcard Book
+0666-00-18,Estreia,15/12/2022,Postcard Book
 0712,Brilhante,15/12/2022,Holiday 2022
 0713,Brilhante,15/12/2022,Holiday 2022
 0133-00-00-03,Brilhante,23/12/2022,Holiday 2022
@@ -2366,7 +2363,7 @@ ID,Column,Date,Event
 0373M,Brilhante,10/01/2023,Twinkling Fantasy
 0373M,Estreia,10/01/2023,Twinkling Fantasy
 0702,Brilhante,10/01/2023,Twinkling Fantasy
-0785,Brilhante,25/01/2023,Raid rotation
+0785,Brilhante,25/01/2023,5-Star Raids
 0694,Brilhante,27/01/2023,Crackling Voltage
 0695,Brilhante,27/01/2023,Crackling Voltage
 0032,Sombroso Brilhante,01/02/2023,Crackling Voltage
@@ -2413,13 +2410,13 @@ ID,Column,Date,Event
 0383M,Brilhante,18/02/2023,Pokémon GO Tour: Hoenn - Las Vegas
 0383M,Estreia,18/02/2023,Pokémon GO Tour: Hoenn - Las Vegas
 0385,Brilhante,18/02/2023,Pokémon GO Tour: Hoenn - Las Vegas
-0999-00-01,Estreia,27/02/2023,Game update
-1000,Estreia,27/02/2023,Game update
-0701,Estreia,01/03/2023,Season 10: Rising Heroes
+0999-00-01,Estreia,27/02/2023,Pokémon Scarlet and Violet connection
+1000,Estreia,27/02/2023,Pokémon Scarlet and Violet connection
+0701,Estreia,01/03/2023,Rising Heroes
 0308M,Brilhante,08/03/2023,Festival of Colors 2023
 0308M,Estreia,08/03/2023,Festival of Colors 2023
 0779,Estreia,08/03/2023,Festival of Colors 2023
-0895,Estreia,11/03/2023,Raid rotation
+0895,Estreia,11/03/2023,Elite Raids
 0079-01,Brilhante,18/03/2023,Slowpoke Community Day
 0080-01,Brilhante,18/03/2023,Slowpoke Community Day
 0199-01,Brilhante,18/03/2023,Slowpoke Community Day
@@ -2467,10 +2464,10 @@ ID,Column,Date,Event
 0700-00-00-03,Estreia,04/04/2023,Spring into Spring 2023
 0742,Estreia,04/04/2023,Spring into Spring 2023
 0743,Estreia,04/04/2023,Spring into Spring 2023
-0894,Estreia,09/04/2023,Raid rotation
+0894,Estreia,09/04/2023,Elite Raids
 0131-00-00-02,Brilhante,13/04/2023,A Mystic Hero
 0131-00-00-02,Estreia,13/04/2023,A Mystic Hero
-0787,Brilhante,17/04/2023,Raid rotation
+0787,Brilhante,17/04/2023,5-Star Raids
 0529,Brilhante,20/04/2023,Sustainability Week 2023
 0530,Brilhante,20/04/2023,Sustainability Week 2023
 0761,Estreia,20/04/2023,Sustainability Week 2023
@@ -2488,7 +2485,7 @@ ID,Column,Date,Event
 0649-00-03,Brilhante,02/05/2023,An Instinctive Hero
 0900,Brilhante,06/05/2023,Kleavor Raid Day
 0900,Estreia,06/05/2023,Kleavor Raid Day
-0788,Brilhante,09/05/2023,Raid rotation
+0788,Brilhante,09/05/2023,5-Star Raids
 0077-00-00-02,Brilhante,11/05/2023,A Valorous Hero
 0077-00-00-02,Estreia,11/05/2023,A Valorous Hero
 0078-00-00-01,Brilhante,11/05/2023,A Valorous Hero
@@ -2499,14 +2496,14 @@ ID,Column,Date,Event
 0654,Brilhante,21/05/2023,Fennekin Community Day
 0655,Brilhante,21/05/2023,Fennekin Community Day
 0150,Sombroso Brilhante,27/05/2023,Rising Shadows
-0538,Sombroso,05/06/2023,Raid rotation
-0539,Sombroso,05/06/2023,Raid rotation
+0538,Sombroso,05/06/2023,Shadow Raids
+0539,Sombroso,05/06/2023,Shadow Raids
 0692,Brilhante,06/06/2023,Water Festival: Beach Week
 0693,Brilhante,06/06/2023,Water Festival: Beach Week
 0769,Estreia,06/06/2023,Water Festival: Beach Week
 0770,Estreia,06/06/2023,Water Festival: Beach Week
-0144,Sombroso Brilhante,10/06/2023,Raid rotation
-0793,Brilhante,15/06/2023,Raid rotation
+0144,Sombroso Brilhante,10/06/2023,Shadow Raids
+0793,Brilhante,15/06/2023,5-Star Raids
 0753,Brilhante,16/06/2023,Solstice Horizons
 0754,Brilhante,16/06/2023,Solstice Horizons
 0074,Sombroso Brilhante,21/06/2023,Solstice Horizons
@@ -2543,8 +2540,8 @@ ID,Column,Date,Event
 0718-00-01,Estreia,20/07/2023,From A to Zygarde
 0718-00-02,Estreia,20/07/2023,From A to Zygarde
 0718-00-03,Estreia,20/07/2023,From A to Zygarde
-0248M,Brilhante,25/07/2023,Raid rotation
-0248M,Estreia,25/07/2023,Raid rotation
+0248M,Brilhante,25/07/2023,Mega Raids
+0248M,Estreia,25/07/2023,Mega Raids
 0696,Brilhante,27/07/2023,Adventure Week 2023
 0697,Brilhante,27/07/2023,Adventure Week 2023
 0698,Brilhante,27/07/2023,Adventure Week 2023
@@ -2558,10 +2555,9 @@ ID,Column,Date,Event
 0142-00-00-01,Brilhante,04/08/2023,Pokémon GO Fest 2023: Osaka
 0142-00-00-01,Estreia,04/08/2023,Pokémon GO Fest 2023: Osaka
 0201-00-13,Brilhante,04/08/2023,Pokémon GO Fest 2023: Osaka
+0201-00-27,Brilhante,04/08/2023,Pokémon GO Fest 2023: Osaka
 0384M,Brilhante,04/08/2023,Pokémon GO Fest 2023: Osaka
 0384M,Estreia,04/08/2023,Pokémon GO Fest 2023: Osaka
-0423-00-01,Brilhante,04/08/2023,Pokémon GO Fest 2023: Global
-0423-00-02,Brilhante,04/08/2023,Pokémon GO Fest 2023: Global
 0479-00-03,Estreia,04/08/2023,Pokémon GO Fest 2023: Osaka
 0548,Brilhante,04/08/2023,Pokémon GO Fest 2023: Osaka
 0549,Brilhante,04/08/2023,Pokémon GO Fest 2023: Osaka
@@ -2592,13 +2588,15 @@ ID,Column,Date,Event
 0143-00-00-01,Sombroso,26/08/2023,Pokémon GO Fest 2023: Global
 0422-00-01,Brilhante,26/08/2023,Pokémon GO Fest 2023: Global
 0422-00-02,Brilhante,26/08/2023,Pokémon GO Fest 2023: Global
+0423-00-01,Brilhante,26/08/2023,Pokémon GO Fest 2023: Global
+0423-00-02,Brilhante,26/08/2023,Pokémon GO Fest 2023: Global
 0595,Brilhante,26/08/2023,Pokémon GO Fest 2023: Global
 0596,Brilhante,26/08/2023,Pokémon GO Fest 2023: Global
 0704,Brilhante,26/08/2023,Pokémon GO Fest 2023: Global
 0705,Brilhante,26/08/2023,Pokémon GO Fest 2023: Global
 0706,Brilhante,26/08/2023,Pokémon GO Fest 2023: Global
 0765,Brilhante,26/08/2023,Pokémon GO Fest 2023: Global
-0145,Sombroso Brilhante,02/09/2023,Raid rotation
+0145,Sombroso Brilhante,02/09/2023,Shadow Raids
 0906,Estreia,05/09/2023,A Paldean Adventure
 0907,Estreia,05/09/2023,A Paldean Adventure
 0908,Estreia,05/09/2023,A Paldean Adventure
@@ -2622,7 +2620,7 @@ ID,Column,Date,Event
 0996,Estreia,10/09/2023,Ultra Unlock: Paldea
 0997,Estreia,10/09/2023,Ultra Unlock: Paldea
 0998,Estreia,10/09/2023,Ultra Unlock: Paldea
-0649-00-01,Brilhante,16/09/2023,Raid rotation
+0649-00-01,Brilhante,16/09/2023,5-Star Raids
 0577,Brilhante,20/09/2023,Psychic Spectacular 2023
 0578,Brilhante,20/09/2023,Psychic Spectacular 2023
 0579,Brilhante,20/09/2023,Psychic Spectacular 2023
@@ -2631,14 +2629,14 @@ ID,Column,Date,Event
 0738,Brilhante,23/09/2023,Grubbin Community Day
 0058-01,Brilhante,27/09/2023,Out to Play
 0059-01,Brilhante,27/09/2023,Out to Play
-0146,Sombroso Brilhante,01/10/2023,Raid rotation
+0146,Sombroso Brilhante,01/10/2023,Shadow Raids
 0025-00-00-053,Brilhante,05/10/2023,Detective Pikachu Returns Event
 0025-00-00-053,Estreia,05/10/2023,Detective Pikachu Returns Event
 0026-00-00-13,Brilhante,05/10/2023,Detective Pikachu Returns Event
 0026-00-00-13,Estreia,05/10/2023,Detective Pikachu Returns Event
 0079-00-00-02,Brilhante,05/10/2023,Detective Pikachu Returns Event
 0079-00-00-02,Estreia,05/10/2023,Detective Pikachu Returns Event
-0799,Brilhante,06/10/2023,Raid rotation
+0799,Brilhante,06/10/2023,5-Star Raids
 0133-00-00-05,Brilhante,07/10/2023,Pokémon GO City Safari Seoul
 0133-00-00-05,Estreia,07/10/2023,Pokémon GO City Safari Seoul
 0134-00-00-04,Brilhante,07/10/2023,Pokémon GO City Safari Seoul
@@ -2668,6 +2666,7 @@ ID,Column,Date,Event
 0025-00-00-054,Brilhante,26/10/2023,Halloween 2023
 0025-00-00-054,Estreia,26/10/2023,Halloween 2023
 0037-00-00-01,Sombroso,26/10/2023,Halloween 2023
+0038-00-00-01,Sombroso,26/10/2023,Halloween 2023
 0069,Sombroso Brilhante,26/10/2023,Halloween 2023
 0070,Sombroso Brilhante,26/10/2023,Halloween 2023
 0071,Sombroso Brilhante,26/10/2023,Halloween 2023
@@ -2703,7 +2702,7 @@ ID,Column,Date,Event
 0104-00-00-01,Estreia,01/11/2023,Día de Muertos 2023
 0105-00-00-01,Brilhante,01/11/2023,Día de Muertos 2023
 0105-00-00-01,Estreia,01/11/2023,Día de Muertos 2023
-0649-00-02,Brilhante,03/11/2023,Raid rotation
+0649-00-02,Brilhante,03/11/2023,5-Star Raids
 0194-01,Brilhante,05/11/2023,Wooper and Paldean Wooper Community Day
 0194-01,Estreia,05/11/2023,Wooper and Paldean Wooper Community Day
 0980,Brilhante,05/11/2023,Wooper and Paldean Wooper Community Day
@@ -2834,7 +2833,7 @@ ID,Column,Date,Event
 0025-00-00-061,Estreia,02/03/2024,Pikachu’s Indonesia Journey: Bali
 0025-00-00-062,Brilhante,02/03/2024,Pikachu’s Indonesia Journey: Bali
 0025-00-00-062,Estreia,02/03/2024,Pikachu’s Indonesia Journey: Bali
-0243,Sombroso Brilhante,02/03/2024,Raid rotation
+0243,Sombroso Brilhante,02/03/2024,Shadow Raids
 0025-00-00-063,Brilhante,05/03/2024,Pokémon Horizons: The Series Celebration Event 2024
 0025-00-00-063,Estreia,05/03/2024,Pokémon Horizons: The Series Celebration Event 2024
 0935,Estreia,05/03/2024,Pokémon Horizons: The Series Celebration Event 2024
@@ -2843,6 +2842,10 @@ ID,Column,Date,Event
 0725,Brilhante,16/03/2024,Litten Community Day
 0726,Brilhante,16/03/2024,Litten Community Day
 0727,Brilhante,16/03/2024,Litten Community Day
+0546-00-00-01,Brilhante,21/03/2024,Verdant Wonders
+0546-00-00-01,Estreia,21/03/2024,Verdant Wonders
+0547-00-00-01,Brilhante,21/03/2024,Verdant Wonders
+0547-00-00-01,Estreia,21/03/2024,Verdant Wonders
 0669-00-01,Brilhante,21/03/2024,Verdant Wonders
 0669-00-02,Brilhante,21/03/2024,Verdant Wonders
 0669-00-03,Brilhante,21/03/2024,Verdant Wonders
@@ -2882,19 +2885,15 @@ ID,Column,Date,Event
 0768,Brilhante,04/04/2024,Sizeable Surprises
 0797,Brilhante,04/04/2024,Sizeable Surprises
 0798,Brilhante,04/04/2024,Sizeable Surprises
-0244,Sombroso Brilhante,06/04/2024,Raid rotation
+0244,Sombroso Brilhante,06/04/2024,Shadow Raids
 0214M,Brilhante,13/04/2024,Mega Heracross Raid Day
 0214M,Estreia,13/04/2024,Mega Heracross Raid Day
 0960,Estreia,22/04/2024,Rediscover Kanto
 0961,Estreia,22/04/2024,Rediscover Kanto
-0245,Sombroso Brilhante,04/05/2024,Raid rotation
+0245,Sombroso Brilhante,04/05/2024,Shadow Raids
 0761,Brilhante,19/05/2024,Bounsweet Community Day
 0762,Brilhante,19/05/2024,Bounsweet Community Day
 0763,Brilhante,19/05/2024,Bounsweet Community Day
-0546-00-00-01,Brilhante,21/05/2024,Verdant Wonders
-0546-00-00-01,Estreia,21/05/2024,Verdant Wonders
-0547-00-00-01,Brilhante,21/05/2024,Verdant Wonders
-0547-00-00-01,Estreia,21/05/2024,Verdant Wonders
 0747,Brilhante,23/05/2024,Ultra Space Wonders
 0748,Brilhante,23/05/2024,Ultra Space Wonders
 0804,Estreia,23/05/2024,Ultra Space Wonders
@@ -2930,9 +2929,9 @@ ID,Column,Date,Event
 0289-00-00-01,Brilhante,07/06/2024,Slumbering Sands
 0289-00-00-01,Estreia,07/06/2024,Slumbering Sands
 0775,Brilhante,07/06/2024,Slumbering Sands
-0795,Brilhante,13/06/2024,Pokémon GO Fest 2024: Madrid
 0739,Brilhante,14/06/2024,Pokémon GO Fest 2024: Madrid
 0740,Brilhante,14/06/2024,Pokémon GO Fest 2024: Madrid
+0795,Brilhante,14/06/2024,Pokémon GO Fest 2024: Madrid
 0636,Brilhante,21/06/2024,Scorching Steps
 0637,Brilhante,21/06/2024,Scorching Steps
 0088-00-00-01,Brilhante,28/06/2024,8th Anniversary Party
@@ -3030,17 +3029,17 @@ ID,Column,Date,Event
 0110-01,Sombroso,26/09/2024,Legendary Heroes
 0110-01,Sombroso Brilhante,26/09/2024,Legendary Heroes
 0888,Brilhante,26/09/2024,Legendary Heroes
-0810,Dinamax,01/10/2024,Max Battle rotation
-0811,Dinamax,01/10/2024,Max Battle rotation
-0812,Dinamax,01/10/2024,Max Battle rotation
-0813,Dinamax,01/10/2024,Max Battle rotation
-0814,Dinamax,01/10/2024,Max Battle rotation
-0815,Dinamax,01/10/2024,Max Battle rotation
-0816,Dinamax,01/10/2024,Max Battle rotation
-0817,Dinamax,01/10/2024,Max Battle rotation
-0818,Dinamax,01/10/2024,Max Battle rotation
-0870,Dinamax,01/10/2024,Max Battle rotation
-0870,Dinamax Brilhante,01/10/2024,Max Battle rotation
+0810,Dinamax,01/10/2024,Power Spots
+0811,Dinamax,01/10/2024,Power Spots
+0812,Dinamax,01/10/2024,Power Spots
+0813,Dinamax,01/10/2024,Power Spots
+0814,Dinamax,01/10/2024,Power Spots
+0815,Dinamax,01/10/2024,Power Spots
+0816,Dinamax,01/10/2024,Power Spots
+0817,Dinamax,01/10/2024,Power Spots
+0818,Dinamax,01/10/2024,Power Spots
+0870,Dinamax,01/10/2024,Power Spots
+0870,Dinamax Brilhante,01/10/2024,Power Spots
 0144-01,Brilhante,04/10/2024,Galarian Expedition
 0145-01,Brilhante,04/10/2024,Galarian Expedition
 0146-01,Brilhante,04/10/2024,Galarian Expedition
@@ -3149,7 +3148,7 @@ ID,Column,Date,Event
 0854-00-02,Estreia,03/12/2024,Just My Cup of Tea
 0855-00-01,Estreia,03/12/2024,Just My Cup of Tea
 0855-00-02,Estreia,03/12/2024,Just My Cup of Tea
-0378,Sombroso Brilhante,07/12/2024,Raid rotation
+0378,Sombroso Brilhante,07/12/2024,Shadow Raids
 0131G,Brilhante,08/12/2024,Gigantamax Lapras Max Battle Day
 0131G,Estreia,08/12/2024,Gigantamax Lapras Max Battle Day
 0098,Dinamax,09/12/2024,Max Monday
@@ -3168,7 +3167,7 @@ ID,Column,Date,Event
 0975,Brilhante,22/12/2024,Holiday 2024
 0615,Dinamax,23/12/2024,Max Monday
 0615,Dinamax Brilhante,23/12/2024,Max Monday
-0379,Sombroso Brilhante,04/01/2025,Raid rotation
+0379,Sombroso Brilhante,04/01/2025,Shadow Raids
 0926,Estreia,04/01/2025,Fidough Fetch
 0927,Estreia,04/01/2025,Fidough Fetch
 0906,Brilhante,05/01/2025,Sprigatito Community Day
@@ -3215,7 +3214,7 @@ ID,Column,Date,Event
 0146,Dinamax Brilhante,03/02/2025,Legendary Flight
 0919,Brilhante,05/02/2025,Small Yet Strong
 0920,Brilhante,05/02/2025,Small Yet Strong
-0377,Sombroso Brilhante,08/02/2025,Raid rotation
+0377,Sombroso Brilhante,08/02/2025,Shadow Raids
 0781,Estreia,11/02/2025,Beloved Buddies
 0519,Dinamax,17/02/2025,Max Monday
 0519,Dinamax Brilhante,17/02/2025,Max Monday
@@ -3525,7 +3524,7 @@ ID,Column,Date,Event
 0884,Dinamax,30/09/2025,Steel Skyline
 0884,Dinamax Brilhante,30/09/2025,Steel Skyline
 0884,Estreia,30/09/2025,Steel Skyline
-0380,Sombroso Brilhante,02/10/2025,Raid rotation
+0380,Sombroso Brilhante,02/10/2025,Shadow Raids
 0376M,Brilhante,04/10/2025,Mega Metagross Raid Day
 0376M,Estreia,04/10/2025,Mega Metagross Raid Day
 1011,Estreia,10/10/2025,Harvest Festival 2025
@@ -3564,7 +3563,7 @@ ID,Column,Date,Event
 0901-00-00-01,Estreia,27/10/2025,Halloween 2025
 0569G,Brilhante,01/11/2025,Gigantamax Garbodor Max Battle Day
 0569G,Estreia,01/11/2025,Gigantamax Garbodor Max Battle Day
-0381,Sombroso Brilhante,02/11/2025,Raid rotation
+0381,Sombroso Brilhante,02/11/2025,Shadow Raids
 0686,Dinamax,03/11/2025,Max Monday
 0686,Dinamax Brilhante,03/11/2025,Max Monday
 0687,Dinamax,03/11/2025,Max Monday
@@ -3631,7 +3630,7 @@ ID,Column,Date,Event
 0731,Brilhante,30/11/2025,Pikipek Community Day
 0732,Brilhante,30/11/2025,Pikipek Community Day
 0733,Brilhante,30/11/2025,Pikipek Community Day
-0485,Sombroso Brilhante,02/12/2025,Raid rotation
+0485,Sombroso Brilhante,02/12/2025,Shadow Raids
 0932,Estreia,02/12/2025,Journey to Paldea
 0933,Estreia,02/12/2025,Journey to Paldea
 0934,Estreia,02/12/2025,Journey to Paldea
@@ -3907,10 +3906,10 @@ ID,Column,Date,Event
 0546,Dinamax Brilhante,04/05/2026,Max Monday
 0547,Dinamax,04/05/2026,Max Monday
 0547,Dinamax Brilhante,04/05/2026,Max Monday
-0095,Sombroso Brilhante,06/05/2026,Raid rotation
-0208,Sombroso Brilhante,06/05/2026,Raid rotation
-0686,Sombroso Brilhante,06/05/2026,Raid rotation
-0687,Sombroso Brilhante,06/05/2026,Raid rotation
+0095,Sombroso Brilhante,06/05/2026,Shadow Raids
+0208,Sombroso Brilhante,06/05/2026,Shadow Raids
+0686,Sombroso Brilhante,06/05/2026,Shadow Raids
+0687,Sombroso Brilhante,06/05/2026,Shadow Raids
 0025-00-00-088,Brilhante,12/05/2026,Spring Marathon
 0025-00-00-088,Estreia,12/05/2026,Spring Marathon
 0955,Estreia,12/05/2026,Spring Marathon
@@ -3945,12 +3944,12 @@ ID,Column,Date,Event
 0025-00-00-092,Brilhante,29/05/2026,Pokémon GO Fest 2026: Tokyo
 0025-00-00-092,Estreia,29/05/2026,Pokémon GO Fest 2026: Tokyo
 0807,Estreia,29/05/2026,Pokémon GO Fest 2026: Tokyo
-0137,Sombroso Brilhante,02/06/2026,Raid rotation
-0233,Sombroso Brilhante,02/06/2026,Raid rotation
-0474,Sombroso Brilhante,02/06/2026,Raid rotation
-0483,Sombroso Brilhante,02/06/2026,Raid rotation
-0622,Sombroso Brilhante,02/06/2026,Raid rotation
-0623,Sombroso Brilhante,02/06/2026,Raid rotation
+0137,Sombroso Brilhante,02/06/2026,Shadow Raids
+0233,Sombroso Brilhante,02/06/2026,Shadow Raids
+0474,Sombroso Brilhante,02/06/2026,Shadow Raids
+0483,Sombroso Brilhante,02/06/2026,Shadow Raids
+0622,Sombroso Brilhante,02/06/2026,Shadow Raids
+0623,Sombroso Brilhante,02/06/2026,Shadow Raids
 0002-00-00-02,Brilhante,04/06/2026,Pokémon GO Fest 2026: Chicago
 0002-00-00-02,Estreia,04/06/2026,Pokémon GO Fest 2026: Chicago
 0003-00-00-02,Brilhante,04/06/2026,Pokémon GO Fest 2026: Chicago
@@ -4036,11 +4035,11 @@ ID,Column,Date,Event
 0823,Sombroso Brilhante,25/06/2026,Flying Taxi: Taken Over
 0227M,Brilhante,27/06/2026,Skarmory Super Mega Raid Day
 0227M,Estreia,27/06/2026,Skarmory Super Mega Raid Day
-0231,Sombroso Brilhante,01/07/2026,Raid rotation
-0232,Sombroso Brilhante,01/07/2026,Raid rotation
-0484,Sombroso Brilhante,01/07/2026,Raid rotation
-0554,Sombroso Brilhante,01/07/2026,Raid rotation
-0555,Sombroso Brilhante,01/07/2026,Raid rotation
+0231,Sombroso Brilhante,01/07/2026,Shadow Raids
+0232,Sombroso Brilhante,01/07/2026,Shadow Raids
+0484,Sombroso Brilhante,01/07/2026,Shadow Raids
+0554,Sombroso Brilhante,01/07/2026,Shadow Raids
+0555,Sombroso Brilhante,01/07/2026,Shadow Raids
 0816,Brilhante,04/07/2026,Sobble Community Day
 0816,Dinamax Brilhante,04/07/2026,Sobble Community Day
 0817,Brilhante,04/07/2026,Sobble Community Day
@@ -4061,7 +4060,7 @@ ID,Column,Date,Event
 0026M-00-02,Estreia,18/07/2026,Raichu Super Mega Raid Day
 0025-00-00-093,Brilhante,21/07/2026,Ultra Unlock: 10th Anniversary Edition
 0025-00-00-093,Estreia,21/07/2026,Ultra Unlock: 10th Anniversary Edition
-0791,Brilhante,22/07/2026,Raid rotation
+0791,Brilhante,22/07/2026,5-Star Raids
 0349,Dinamax,27/07/2026,Max Monday
 0349,Dinamax Brilhante,27/07/2026,Max Monday
 0350,Dinamax,27/07/2026,Max Monday
@@ -4073,12 +4072,12 @@ ID,Column,Date,Event
 0467,Dinamax Brilhante,03/08/2026,Max Monday
 0872,Brilhante,04/08/2026,Summer Marathon: Arctic Embers
 0873,Brilhante,04/08/2026,Summer Marathon: Arctic Embers
-0079,Sombroso Brilhante,05/08/2026,Raid rotation
-0080,Sombroso Brilhante,05/08/2026,Raid rotation
-0199,Sombroso Brilhante,05/08/2026,Raid rotation
-0453,Sombroso Brilhante,05/08/2026,Raid rotation
-0454,Sombroso Brilhante,05/08/2026,Raid rotation
-0487-00-01,Sombroso Brilhante,05/08/2026,Raid rotation
+0079,Sombroso Brilhante,05/08/2026,Shadow Raids
+0080,Sombroso Brilhante,05/08/2026,Shadow Raids
+0199,Sombroso Brilhante,05/08/2026,Shadow Raids
+0453,Sombroso Brilhante,05/08/2026,Shadow Raids
+0454,Sombroso Brilhante,05/08/2026,Shadow Raids
+0487-00-01,Sombroso Brilhante,05/08/2026,Shadow Raids
 0827,Brilhante,16/08/2026,Nickit Community Day
 0828,Brilhante,16/08/2026,Nickit Community Day
 0129,Dinamax,17/08/2026,Max Monday
@@ -4090,7 +4089,7 @@ ID,Column,Date,Event
 0845-00-02,Estreia,18/08/2026,Ultra Unlock: Water Festival
 0846,Estreia,18/08/2026,Ultra Unlock: Water Festival
 0847,Estreia,18/08/2026,Ultra Unlock: Water Festival
-0792,Brilhante,19/08/2026,Raid rotation
+0792,Brilhante,19/08/2026,5-Star Raids
 0121M,Brilhante,22/08/2026,Ultra Unlock: Starmie Super Mega Raid Day
 0121M,Estreia,22/08/2026,Ultra Unlock: Starmie Super Mega Raid Day
 0237,Dinamax,24/08/2026,Max Monday
@@ -4108,7 +4107,7 @@ ID,Column,Date,Event
 0942,Estreia,08/09/2026,Mega Squads
 0943,Estreia,08/09/2026,Mega Squads
 0973,Brilhante,08/09/2026,Mega Squads
-0195,Sombroso Brilhante,09/09/2026,Raid rotation
+0195,Sombroso Brilhante,09/09/2026,Shadow Raids
 0025-00-00-096,Brilhante,12/09/2026,PokéXciting!
 0025-00-00-096,Estreia,12/09/2026,PokéXciting!
 0111,Dinamax,14/09/2026,Max Monday
@@ -4134,23 +4133,23 @@ ID,Column,Date,Event
 1019,Brilhante,29/09/2026,Harvest Festival: Applin Picking
 0296,Sombroso Brilhante,02/10/2026,Harvest Festival: Taken Over
 0297,Sombroso Brilhante,02/10/2026,Harvest Festival: Taken Over
-0644,Sombroso,02/10/2026,Harvest Festival: Applin Picking
+0644,Sombroso,02/10/2026,Harvest Festival: Taken Over
 0644,Sombroso Brilhante,02/10/2026,Harvest Festival: Taken Over
-0674,Sombroso,02/10/2026,Harvest Festival: Applin Picking
+0674,Sombroso,02/10/2026,Harvest Festival: Taken Over
 0674,Sombroso Brilhante,02/10/2026,Harvest Festival: Taken Over
-0675,Sombroso,02/10/2026,Harvest Festival: Applin Picking
+0675,Sombroso,02/10/2026,Harvest Festival: Taken Over
 0675,Sombroso Brilhante,02/10/2026,Harvest Festival: Taken Over
-0753,Sombroso,02/10/2026,Harvest Festival: Applin Picking
+0753,Sombroso,02/10/2026,Harvest Festival: Taken Over
 0753,Sombroso Brilhante,02/10/2026,Harvest Festival: Taken Over
-0754,Sombroso,02/10/2026,Harvest Festival: Applin Picking
+0754,Sombroso,02/10/2026,Harvest Festival: Taken Over
 0754,Sombroso Brilhante,02/10/2026,Harvest Festival: Taken Over
-0767,Sombroso,02/10/2026,Harvest Festival: Applin Picking
+0767,Sombroso,02/10/2026,Harvest Festival: Taken Over
 0767,Sombroso Brilhante,02/10/2026,Harvest Festival: Taken Over
-0768,Sombroso,02/10/2026,Harvest Festival: Applin Picking
+0768,Sombroso,02/10/2026,Harvest Festival: Taken Over
 0768,Sombroso Brilhante,02/10/2026,Harvest Festival: Taken Over
-0769,Sombroso,02/10/2026,Harvest Festival: Applin Picking
+0769,Sombroso,02/10/2026,Harvest Festival: Taken Over
 0769,Sombroso Brilhante,02/10/2026,Harvest Festival: Taken Over
-0770,Sombroso,02/10/2026,Harvest Festival: Applin Picking
+0770,Sombroso,02/10/2026,Harvest Festival: Taken Over
 0770,Sombroso Brilhante,02/10/2026,Harvest Festival: Taken Over
 0944,Brilhante,02/10/2026,Harvest Festival: Taken Over
 0945,Brilhante,02/10/2026,Harvest Festival: Taken Over
@@ -4197,9 +4196,9 @@ ID,Column,Date,Event
 0609M,Estreia,31/10/2026,Chandelure Super Mega Raid Day
 0971,Brilhante,01/11/2026,Halloween 2026
 0972,Brilhante,01/11/2026,Halloween 2026
-0394,Sombroso Brilhante,04/11/2026,Raid rotation
-0395,Sombroso Brilhante,04/11/2026,Raid rotation
-0641-00-01,Sombroso Brilhante,04/11/2026,Raid rotation
+0394,Sombroso Brilhante,04/11/2026,Shadow Raids
+0395,Sombroso Brilhante,04/11/2026,Shadow Raids
+0641-00-01,Sombroso Brilhante,04/11/2026,Shadow Raids
 0068-00-00-01,Brilhante,06/11/2026,Pokémon GO Wild Area 2026: Sendai • Tohoku
 0068-00-00-01,Estreia,06/11/2026,Pokémon GO Wild Area 2026: Sendai • Tohoku
 0483,Dinamax,06/11/2026,Pokémon GO Wild Area 2026: Sendai • Tohoku

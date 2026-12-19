@@ -1,0 +1,571 @@
+Event,Evento,Type
+Game launch,Lançamento do jogo,generation
+Ditto discovered,Ditto foi descoberto,event
+Johto release,Chegada de Johto,generation
+Holiday 2016,Festas do Pokémon GO 2016,event
+Pokémon Day 2017,Dia de Pokémon 2017,event
+Water Festival 2017,Festival Aquático 2017,event
+1st Anniversary,Primeiro aniversário,event
+Pokémon GO Fest 2017,Pokémon GO Fest 2017,go_fest
+Pokémon GO Park,Pokémon GO Park,in_person
+Pokémon GO Stadium,Pokémon GO Stadium,in_person
+5-Star Raids,Reides de cinco estrelas,raids
+Halloween 2017,Halloween 2017,event
+Hoenn release,Chegada de Hoenn,generation
+Holiday 2017,Festas do Pokémon GO 2017,event
+Hoenn Celebration 2018,Celebração de Hoenn 2018,event
+Valentine's Day 2018,Dia dos Namorados 2018,event
+Lunar New Year 2018,Ano Novo Lunar 2018,event
+Dratini Community Day,Dia Comunitário de Dratini,community_day
+Pokémon Day 2018,Dia de Pokémon 2018,event
+Eggstravaganza 2018,Extravagância de Ovos 2018,event
+Bulbasaur Community Day,Dia Comunitário de Bulbasaur,community_day
+A Mythical Discovery,Uma descoberta mítica,research
+April Fools' Day,Dia da Mentira,event
+Mareep Community Day,Dia Comunitário de Mareep,community_day
+Earth Day 2018,Dia da Terra 2018,event
+Battle Showdown 2018,Desafio de Força 2018,event
+Charmander Community Day,Dia Comunitário de Charmander,community_day
+Adventure Week 2018,Semana de Aventuras 2018,event
+Alolan Exeggutor Event,Evento de Exeggutor de Alola,event
+Water Festival 2018,Festival Aquático 2018,event
+E3 2018,E3 2018,in_person
+Larvitar Community Day,Dia Comunitário de Larvitar,community_day
+Friends and Trading,Amizades e trocas,feature
+Alolan Rattata in the wild,Rattata de Alola na natureza,event
+Pokémon GO Safari Zone Dortmund,Zona de Safári em Dortmund,in_person
+2nd Anniversary,Segundo aniversário,event
+Articuno Raid Day,Dia de Reides: Articuno,raid_day
+Squirtle Community Day,Dia Comunitário de Squirtle,community_day
+Pokémon GO Fest 2018,Pokémon GO Fest 2018,go_fest
+3-Star Raids,Reides de três estrelas,raids
+4-Star Raids,Reides de quatro estrelas,raids
+Zapdos Raid Day,Dia de Reides: Zapdos,raid_day
+August 2018 Field Research,Pesquisa de campo de agosto de 2018,research
+Eevee Community Day,Dia Comunitário de Eevee,community_day
+Johto Festival,Festival de Johto,event
+Pokémon GO Safari Zone Yokosuka,Zona de Safári em Yokosuka,in_person
+September 2018 Field Research,Pesquisa de campo de setembro de 2018,research
+Moltres Raid Day,Dia de Reides: Moltres,raid_day
+Ultra Bonus Event 2018,Evento ultrabônus 2018,event
+Chikorita Community Day,Dia Comunitário de Chikorita,community_day
+EX Raids,Reides EX,raids
+October 2018 Field Research,Pesquisa de campo de outubro de 2018,research
+Fragment Hat Pikachu,Pikachu com chapéu Fragment,event
+Psychic Spectacular 2018,Espetáculo Psíquico 2018,event
+Female Day,Dia dos Pokémon fêmeas,event
+Sinnoh release,Chegada de Sinnoh,generation
+Beldum Community Day,Dia Comunitário de Beldum,community_day
+Halloween 2018,Dia das Bruxas 2018,event
+November 2018 Field Research,Pesquisa de campo de novembro de 2018,research
+Pokémon GO Safari Zone Tainan,Zona de Safári em Tainan,in_person
+Gengar Raid Day,Dia de Reides: Gengar,raid_day
+Ingress Prime Celebration,Celebração do Ingress Prime,event
+Cyndaquil Community Day,Dia Comunitário de Cyndaquil,community_day
+Hatchathon 2018,Maratovo 2018,event
+Mystery Box,Caixa Misteriosa,feature
+Let's Go Celebration,Celebração de Pokémon: Let’s Go,event
+December 2018 Field Research,Pesquisa de campo de dezembro de 2018,research
+Tottori Festival,Festival de Tottori,in_person
+Holiday 2018,Festas do Pokémon GO de 2018,event
+January 2019 Field Research,Pesquisa de campo de janeiro de 2019,research
+Totodile Community Day,Dia Comunitário de Totodile,community_day
+Hoenn Celebration 2019,Celebração de Hoenn 2019,event
+Feebas Limited Research,Pesquisa limitada de Feebas,research
+Pokémon GO Safari Zone Porto Alegre,Zona de Safári em Porto Alegre,in_person
+Lunar New Year 2019,Ano Novo Lunar 2019,event
+Valentine's Day 2019,Dia dos Namorados Internacional 2019,event
+Swinub Community Day,Dia Comunitário de Swinub,community_day
+Latias Special Raid Weekend,Fim de semana especial de Reides: Latias,raid_day
+Clamperl Limited Research,Pesquisa limitada de Clamperl,research
+GO Snapshot,Retrato GO,feature
+Pokémon Day 2019,Dia de Pokémon 2019,event
+March 2019 Field Research,Pesquisa de campo de março de 2019,research
+Battle Showdown 2019,Desafio de Força 2019,event
+Equinox 2019,Equinócio 2019,event
+Treecko Community Day,Dia Comunitário de Treecko,community_day
+Lotad Limited Research,Pesquisa limitada de Lotad,research
+April Fools 2019,Dia da Mentira 2019,event
+Bug Out 2019,Caça aos Insetos 2019,event
+Bagon Community Day,Dia Comunitário de Bagon,community_day
+Latios Special Raid Week,Semana especial de Reides: Latios,raid_day
+Eggstravaganza 2019,Extravagância de Ovos 2019,event
+Pokémon GO Safari Zone Sentosa,Zona de Safári em Sentosa,in_person
+Earth Day 2019,Dia da Terra 2019,event
+May 2019 Field Research,Pesquisa de campo de maio de 2019,research
+Detective Pikachu Celebration,Celebração de POKÉMON Detetive Pikachu,event
+Torchic Community Day,Dia Comunitário de Torchic,community_day
+Extraordinary Raid Week,Semana extraordinária de reide,raid_day
+Adventure Week 2019,Semana Aventura 2019,event
+Slakoth Community Day,Dia Comunitário de Slakoth,community_day
+Pokémon GO Fest 2019 Chicago,Pokémon GO Fest 2019: Chicago,go_fest
+3rd Anniversary,Terceiro aniversário,event
+Raikou Raid Day,Dia de Reides: Raikou,raid_day
+July 2019 Field Research,Pesquisa de campo de julho de 2019,research
+Pokémon GO Fest 2019 Dortmund,Pokémon GO Fest 2019: Dortmund,go_fest
+Entei Raid Day,Dia de Reides: Entei,raid_day
+Mudkip Community Day,Dia Comunitário de Mudkip,community_day
+Straw Hat Pikachu,Pikachu Chapéu de Palha,event
+Team GO Rocket first appearance,Primeira aparição da Equipe GO Rocket,team_go_rocket
+Team GO Rocket Disruption,Desestabilização da Equipe GO Rocket,team_go_rocket
+Team GO Rocket Grunts,Recrutas da Equipe GO Rocket,team_go_rocket
+Ralts Community Day,Dia Comunitário de Ralts,community_day
+Gift Event,Evento de presentes,event
+Pokémon GO Fest 2019 Yokohama,Pokémon GO Fest 2019: Yokohama,go_fest
+Suicune Raid Day,Dia de Reides: Suicune,raid_day
+Water Festival 2019,Festival Aquático 2019,event
+Johto Journey,Jornada Johto,event
+September 2019 Field Research,Pesquisa de campo de setembro de 2019,research
+Turtwig Community Day,Dia Comunitário de Turtwig,community_day
+A Unova Unveiling,Uma revelação Unova,event
+Pokémon GO Safari Zone Montreal,Zona de Safári de Montreal,in_person
+World Tourism Day,Dia mundial de turismo,event
+Pokémon GO Safari Zone New Taipei City,Zona de Safári em Nova Taipé,in_person
+Trapinch Community Day,Dia Comunitário de Trapinch,community_day
+Halloween 2019,Halloween 2019,event
+A Colossal Discovery,Uma Descoberta Colossal,research
+Team GO Rocket Leaders Disruption,Desestabilização dos Líderes da Equipe GO Rocket,team_go_rocket
+Chimchar Community Day,Dia Comunitário de Chimchar,community_day
+Galarian Weezing Event,Evento de Weezing de Galar,event
+Supereffective Week,Semana Supereficaz,event
+A Challenging Development,Um desenvolvimento desafiador,team_go_rocket
+Evolution Event,Evento Evolução,event
+Egg pool update,Mudança nos Ovos,feature
+Holiday 2019,Festas do Pokémon GO 2019,event
+January 2020 Field Research,Pesquisa de campo de janeiro de 2020,research
+The Take-Over Continues,A invasão continua,team_go_rocket
+Hatchathon 2020,Maratovo de Sincroaventura 2020,event
+Unova release,Chegada de Unova,generation
+Piplup Community Day,Dia Comunitário de Piplup,community_day
+Lunar New Year 2020,Ano Novo Lunar 2020,event
+GO Battle League: Preseason,Pré-temporada da Liga de Batalha GO,go_battle_league
+A Professor’s Work is Never Done,O trabalho de um professor nunca termina,team_go_rocket
+February 2020 Research Breakthrough,Descoberta extraordinária de fevereiro de 2020,research
+Minccino Limited Research,Pesquisa limitada do Minccino,research
+Sinnoh Celebration 2020,Celebração da região de Sinnoh 2020,event
+Valentine's Day 2020,Dia de São Valentim 2020,event
+Lickitung Raid Day,Dia de Reides do Lickitung,raid_day
+Rhyhorn Community Day,Dia Comunitário de Rhyhorn,community_day
+Pokémon Day 2020,Dia de Pokémon 2020,event
+March 2020 Field Research,Pesquisa de campo de março de 2020,research
+The Shadowy Threat Grows,A crescente ameaça nas sombras,team_go_rocket
+Team GO Rocket Global Take-over,Ataque global da Equipe GO Rocket,team_go_rocket
+GO Battle League Season 1 Launch Celebration,Celebração do lançamento da 1ª Temporada da Liga de Batalha GO,go_battle_league
+GO Battle League: Season 1,1ª Temporada da Liga de Batalha GO,go_battle_league
+A Drive to Investigate,Uma análise de disco,research
+Pokémon GO Safari Zone St. Louis,Zona de Safári em St. Louis,in_person
+Psychic Spectacular 2020,Espetáculo Psíquico 2020,event
+Tricky Pokémon 2020,Pokémon Brincalhões 2020,event
+Spring Event,Evento de primavera,event
+Pokémon GO Safari Zone Liverpool,Zona de Safári em Liverpool,in_person
+Buddy Up,Companhevento,event
+Abra Community Day,Dia Comunitário de Abra,community_day
+Throwback Challenge 2020: Kanto,Desafio retrô 2020: Kanto,event
+Pokémon GO Safari Zone Philadelphia,Zona de Safári da Filadélfia,in_person
+Throwback Challenge 2020: Johto,Desafio retrô 2020: Johto,event
+Throwback Challenge 2020: Hoenn,Desafio retrô 2020: Hoenn,event
+Throwback Challenge 2020: Sinnoh,Desafio retrô 2020: Sinnoh,event
+Seedot Community Day,Dia Comunitário de Seedot,community_day
+June 2020 Field Research,Pesquisa de campo de junho de 2020,research
+Throwback Challenge Champion 2020,Campeão do Desafio retrô 2020,research
+Galarian Farfetch'd Event,Evento de Farfetch’d de Galar,event
+Weedle Community Day,Dia Comunitário de Weedle,community_day
+Bug Out 2020,Caça aos Insetos 2020,event
+4th Anniversary,Quarto aniversário,event
+Jessie and James debut,Estreia de Jessie e James,team_go_rocket
+Team GO Rocket Event,Evento da Equipe GO Rocket,team_go_rocket
+Summer Event,Evento temático de julho,event
+Pokémon GO Fest 2020,Pokémon GO Fest 2020,go_fest
+GO Fest 2020: Rocket Straight to Victory,GO Fest 2020: Foguete direto para a vitória,go_fest
+Dragon Week,Semana do Dragão,event
+Enigma Week,Semana do Enigma,event
+Unova Week,Semana Unova,event
+Mega Evolution,Megaevolução,feature
+September 2020 Field Research,Pesquisa de campo de setembro de 2020,research
+Mega Battle Challenge,Desafio de Megabatalha,event
+Mega Raid Challenge,Desafio de Megarreide,event
+Porygon Community Day,Dia Comunitário de Porygon,community_day
+Mega Buddy Challenge,Desafio de Megacompanheiro,event
+Fashion Week 2020,Fashion Week 2020,event
+Pikachu Spotlight Hour,Hora do Pokémon em destaque: Pikachu,spotlight_hour
+The Seasons Change: Part 1,Evento de outono: Parte 1,event
+The Seasons Change: Part 2,Evento de outono: Parte 2,event
+The Crown Tundra Event,Evento de The Crown Tundra,event
+Halloween 2020,Halloween 2020,event
+November 2020 Field Research,Pesquisa de campo de novembro de 2020,research
+Pokémon GO Special Weekend November 2020,Fim de semana especial de Pokémon GO: novembro de 2020,in_person
+Pokémon HOME Event,Evento do Pokémon HOME,event
+Pokémon GO City Spotlight,City Spotlight 2020,in_person
+Lake Legends Event,Evento dos Lendários dos lagos,event
+GO Battle League: Season 6,6ª Temporada da Liga de Batalha GO,go_battle_league
+Kalos release,Chegada de Kalos,generation
+Mega Raids,Megarreides,raids
+Season of Celebration,Temporada de celebração,season
+Kalos Launch Event,Celebração de Kalos,event
+Wooper Watch,De olho em Wooper,event
+Secrets of the Jungle Event 2020,Evento Segredos da selva 2020,event
+Galarian Mr. Mime Event,Evento de Mr. Mime de Galar,event
+Holiday 2020,Festas do Pokémon GO 2020,event
+New Year's 2021,Ano Novo 2021,event
+Unova Celebration Event,Celebração de Unova,event
+Sinnoh Celebration Event,Celebração de Sinnoh,event
+Johto Celebration Event,Celebração de Johto,event
+Team GO Rocket Celebration,Celebração da Equipe GO Rocket,team_go_rocket
+Lunar New Year 2021,Ano Novo Lunar 2021,event
+Valentine's Day 2021,Dia de São Valentim 2021,event
+Pokémon GO Tour: Kanto,Pokémon GO Tour: Kanto,go_tour
+Season of Legends,Temporada das Lendas,season
+Fletchling Community Day,Dia Comunitário de Fletchling,community_day
+Searching for Legends,Em busca de lendas,event
+Charge Up,Carga total,event
+Weather Week 2021,Semana climática 2021,event
+Tricky Pokémon 2021,Pokémon Travessos 2021,event
+Spring into Spring 2021,Primavera 2021,event
+Rivals' Week,Semana de Rivais,event
+Sustainability Week 2021,Semana da sustentabilidade 2021,event
+New Pokémon Snap Celebration,Celebração New Pokémon Snap,event
+Luminous Legends X,Lendas luminosas X,event
+Swablu Community Day,Dia Comunitário de Swablu,community_day
+Luminous Legends Y,Lendas luminosas Y,event
+GO Battle League: Season 8,8ª Temporada da Liga de Batalha GO,go_battle_league
+A Very Slow Discovery,Uma descoberta bem vagarosa,event
+A Seven-Colored Shadow,Uma Sombra de Sete Cores,team_go_rocket
+Summer Solstice 2021,Solstício 2021,event
+Bidoof Breakout,Invasão de Bidoof,event
+Tepig Community Day,Dia Comunitário de Tepig,community_day
+5th Anniversary,Celebração do quinto aniversário,event
+Pokémon GO Fest 2021,Pokémon GO Fest 2021,go_fest
+Ultra Unlock Part 1: Time,Ultradesbloqueio Parte 1: tempo,event
+Ultra Unlock Part 2: Space,Ultradesbloqueio Parte 2: espaço,event
+Ultra Unlock Part 3: Sword and Shield,Ultradesbloqueio Parte 3: Espada e Escudo,event
+Hoopa's Arrival,Chegada de Hoopa,event
+Psychic Spectacular 2021,Espetáculo Psíquico 2021,event
+Oshawott Community Day,Dia Comunitário de Oshawott,community_day
+Fashion Week 2021,Fashion Week 2021,event
+Secrets of the Jungle Event 2021,Segredos da selva,event
+Halloween 2021,Travessura de Halloween 2021,event
+Festival of Lights 2021,Festival das luzes 2021,event
+A Looming Shadow Returns!,O retorno da sombra à espreita!,team_go_rocket
+Pokémon BD & SP Event,Evento Pokémon Brilliant Diamond e Pokémon Shining Pearl,event
+Mischief Unbound,Travessura libertada,event
+Season of Heritage,Temporada de legado,season
+Dragonspiral Descent,Descensão Dragãoespiral,event
+Holiday 2021,Festas de inverno 2021,event
+New Year's 2022,Ano Novo de 2022,event
+Mountains of Power,Montanhas do poder,event
+Power Plant,Usina Elétrica,event
+Team GO Rocket Strikes,Equipe GO Rocket ataca!,team_go_rocket
+Lunar New Year 2022,Ano Novo Lunar 2022,event
+Valentine's Day 2022,Dia dos Namorados Internacional 2022,event
+Hoppip Community Day,Dia Comunitário de Hoppip,community_day
+GO Tour Poké Ball Prep Rally,GO Tour Poké Ball Prep Rally,event
+Pokémon GO Tour: Johto,Pokémon GO Tour: Johto,go_tour
+Season of Alola,Temporada de Alola,season
+Welcome to Alola,Bem-vindo(a) a Alola,event
+Festival of Colors 2022,Festival das Cores 2022,event
+Pokémon Air Adventures,Aventuras Aéreas Pokémon,in_person
+Lush Jungle,Selva exuberante,event
+All-Hands Rocket Retreat,Retirada Estratégica da Equipe Rocket,team_go_rocket
+Spring into Spring 2022,Páscoa 2022,event
+Sustainability Week 2022,Semana da sustentabilidade 2022,event
+Stufful Community Day,Dia Comunitário de Stufful,community_day
+A Mega Moment,Megamomento,event
+Pokémon Air Adventures 2022,Aventuras Aéreas Pokémon 2022,event
+Water Festival 2022,Festival Aquático 2022,event
+Pokémon GO Safari Zone Seville,Zona de Safári: Sevilha,in_person
+Alola to Alola,Alola to Alola,event
+Pokémon GO Fest 2022,Pokémon GO Fest 2022,go_fest
+Adventure Week 2022,Semana Aventura 2022,event
+Pokémon TCG Crossover Event,Evento crossover do Pokémon Estampas Ilustradas,event
+Pokémon GO Fest 2022 Berlin,Pokémon GO Fest 2022: Berlim,go_fest
+6th Anniversary,6º aniversário,event
+Battle Weekend,Fim de semana de batalhas,go_battle_league
+Starly Community Day,Dia Comunitário de Starly,community_day
+Pokémon GO Fest 2022 Seattle,Pokémon GO Fest 2022: Seattle,go_fest
+Daily Adventure Incense,Incenso de Aventura Diário,feature
+Hisuian Discoveries,Descobertas de Hisui,event
+Hisuian Discoveries Raid Day,Ultrabônus: dia de Reides das Descobertas de Hisui,raid_day
+Pokémon GO Fest 2022 Sapporo,Pokémon GO Fest 2022: Sapporo,go_fest
+Bug Out 2022,Caça aos Insetos! 2022,event
+Pokémon World Championships 2022,Campeonato Mundial de Pokémon 2022,event
+Pokémon GO Fest 2022 Finale,Pokémon GO Fest 2022: Finale,go_fest
+Season of Light,Temporada da Luz,season
+Inkay Limited Research,Pesquisa limitada com Inkay,research
+Psychic Spectacular 2022,Espetáculo Psíquico 2022,event
+Test Your Mettle,Teste sua Coragem,event
+Pokémon GO Safari Zone Goyang,Zona de Safári: Goyang,in_person
+Fashion Week 2022,Semana da Moda 2022,event
+October 2022 Research Breakthrough,Descoberta extraordinária de outubro de 2022,research
+Evolving Stars,Estrelas em Evolução,event
+Festival of Lights 2022,Festival das luzes 2022,event
+Litwick Community Day,Dia Comunitário de Litwick,community_day
+Halloween 2022,Halloween 2022,event
+Pokémon GO Safari Zone New Taipei City 2022,Zona de Safári: Taipé 2022,in_person
+Día de Muertos 2022,Dia dos Mortos 2022,event
+Greedy Gluttons,Comilões ambiciosos,event
+Teddiursa Community Day,Dia Comunitário de Teddiursa,community_day
+Pokémon GO Safari Zone Singapore,Zona de Safári: Singapura,in_person
+Astral Eclipse,Eclipse Astral,event
+Mythical Wishes,Desejos Míticos,season
+Hoenn Mega Raid Day,Dia de Megarreides de Hoenn,raid_day
+Mythic Blade,Lâmina Mítica,event
+Something Extraordinary,Algo Extraordinário,research
+Holiday 2022,Festas de fim de ano 2022,event
+Postcard Book,Livro de Cartões Postais,feature
+New Year's 2023,Ano Novo 2023,event
+Chespin Community Day,Dia Comunitário de Chespin,community_day
+Twinkling Fantasy,Fantasias cintilantes,event
+Crackling Voltage,Voltagem estalante,event
+Valentine's Day 2023,Dia dos Namorados Internacional 2023,event
+Pokémon GO Tour: Hoenn - Las Vegas,Pokémon GO Tour: Hoenn – Las Vegas,go_tour
+Pokémon Scarlet and Violet connection,Conexão com Pokémon Scarlet e Pokémon Violet,feature
+Rising Heroes,Heróis em Ascensão,season
+Festival of Colors 2023,Festival das Cores 2023,event
+Elite Raids,Reides de Elite,raids
+Slowpoke Community Day,Dia Comunitário de Slowpoke,community_day
+Let's GO!,Let’s GO,event
+Spring into Spring 2023,Páscoa 2023,event
+A Mystic Hero,Um herói sábio,event
+Sustainability Week 2023,Semana da sustentabilidade 2023,event
+Stunfisk Limited Research,Dia de pesquisa limitada de Stunfisk,research
+An Instinctive Hero,Um herói instintivo,event
+Kleavor Raid Day,Dia de Reides de Kleavor,raid_day
+A Valorous Hero,Um herói de valor,event
+Fennekin Community Day,Dia Comunitário de Fennekin,community_day
+Rising Shadows,Sombras em ascensão,team_go_rocket
+Shadow Raids,Reides Sombrosos,raids
+Water Festival: Beach Week,Festival Aquático: Semana na Praia,event
+Solstice Horizons,Horizontes do solstício,event
+Dark Flames,Chamas sombrias,event
+7th Anniversary Party,Festa de 7º aniversário,event
+Catching Some Z's,Tirando um cochilo,event
+From A to Zygarde,De A a Zygarde,research
+Adventure Week 2023,Semana Aventura 2023,event
+Pokémon Air Adventures 2023,Aventuras Aéreas Pokémon 2023,in_person
+Pokémon GO Fest 2023: London,Pokémon GO Fest 2023: Londres,go_fest
+Pokémon GO Fest 2023: Osaka,Pokémon GO Fest 2023: Osaka,go_fest
+2023 Pokémon World Championships,Campeonato Mundial de Pokémon 2023,event
+Froakie Community Day,Dia Comunitário de Froakie,community_day
+Pokémon GO Fest 2023: New York City,Pokémon GO Fest 2023: Nova York,go_fest
+Pokémon GO Fest 2023: Global,Pokémon GO Fest 2023: Global,go_fest
+A Paldean Adventure,Uma aventura em Paldea,event
+Ultra Unlock: Paldea,Ultrabônus: Paldea,event
+Psychic Spectacular 2023,Espetáculo Psíquico 2023,event
+Grubbin Community Day,Dia Comunitário de Grubbin,community_day
+Out to Play,Sair para jogar,event
+Detective Pikachu Returns Event,Evento Detective Pikachu Returns,event
+Pokémon GO City Safari Seoul,Safári urbano: Seul,in_person
+Harvest Festival 2023,Festival da Colheita 2023,event
+Halloween 2023,Halloween 2023,event
+Día de Muertos 2023,Dia dos Mortos 2023,event
+Wooper and Paldean Wooper Community Day,Dia Comunitário de Wooper e Wooper de Paldea,community_day
+Festival of Lights 2023,Festival das luzes 2023,event
+Mega Garchomp Raid Day,Dia de Reides de Mega Garchomp,raid_day
+Fashion Week 2023,Fashion Week 2023,event
+Hisuian Samurott Raid Day,Dia de Reides com Samurott de Hisui,raid_day
+Along the Routes,No caminho das Rotas,event
+Catch Mastery: Ice,Mestre da captura: Gelo,event
+Holiday 2023,Festas de fim de ano 2023,event
+New Year's 2024,Ano Novo de 2024,event
+Lustrous Odyssey,Uma odisseia ilustre,event
+Rowlet Community Day,Dia Comunitário de Rowlet,community_day
+Dazzling Dream,Sonho deslumbrante,event
+Hisuian Typhlosion Raid Day,Dia de Reides com Typhlosion de Hisui,raid_day
+Raging Battles,Batalhas ferozes,event
+Taken Treasures,Tesouros roubados,team_go_rocket
+Lunar New Year: Dragons Unleashed,Ano Novo Lunar: Dragões à solta,event
+Hisuian Decidueye Raid Day,Dia de Reides de Decidueye de Hisui,raid_day
+Carnival of Love,Carnaval do Amor,event
+Pokémon GO Tour: Sinnoh - Los Angeles,Pokémon GO Tour: Sinnoh – Los Angeles,go_tour
+World of Wonders,Mundo das Maravilhas,season
+Pikachu’s Indonesia Journey: Bali,Jornada do Pikachu pela Indonésia: Bali,in_person
+Pokémon Horizons: The Series Celebration Event 2024,Evento de celebração da série Pokémon: Horizontes,event
+Litten Community Day,Dia Comunitário de Litten,community_day
+Verdant Wonders,Maravilhas Verdejantes,event
+World of Wonders: Taken Over,Mundo das Maravilhas: Invasão,team_go_rocket
+Sizeable Surprises,Pequenas e Grandes Surpresas,event
+Mega Heracross Raid Day,Dia de Reides de Mega Heracross,raid_day
+Rediscover Kanto,Redescubra Kanto,event
+Bounsweet Community Day,Dia Comunitário de Bounsweet,community_day
+Ultra Space Wonders,Maravilhas do Ultraespaço,event
+Pokémon GO Fest 2024: Sendai,Festival de Pokémon GO 2024: Sendai,go_fest
+Slumbering Sands,Areias Relaxantes,event
+Pokémon GO Fest 2024: Madrid,Festival de Pokémon GO 2024: Madri,go_fest
+Scorching Steps,Passos Abrasadores,event
+8th Anniversary Party,Festa de 8º aniversário,event
+Pokémon GO Fest 2024: New York City,Festival de Pokémon GO 2024: Nova York,go_fest
+Pokémon GO Fest 2024: Global – Early Access Eggs-travaganza,Festival de Pokémon GO 2024: Global – Acesso antecipado à extravagância de Ovos,go_fest
+Ultra Unlock: Better Together,Ultradesbloqueio: A União Faz a Força,event
+Tynamo Community Day,Dia Comunitário de Tynamo,community_day
+Ultra Unlock: Strength of Steel,Ultradesbloqueio: Força do Aço,event
+Ultra Unlock: Mega Lucario Raid Day,Ultradesbloqueio: dia de Reides de Mega Lucario,raid_day
+Adventure Week: Taken Over,Semana Aventura: A Invasão,team_go_rocket
+2024 Pokémon World Championships,Campeonato Mundial Pokémon 2024,event
+Popplio Community Day,Dia Comunitário de Popplio,community_day
+GO All Out,Jogue com Força,event
+To the Max!,Maximizar!,research
+Falinks Raid Day,Dia de Reides com Falinks,raid_day
+GO Big,Jogue Grande,feature
+Psychic Spectacular 2024,Espetáculo Psíquico 2024,event
+Oranguru and Passimian Research Day,Dia de Pesquisa: Oranguru e Passimian,research
+Legendary Heroes,Heróis Lendários,event
+Power Spots,Pontos de Energia,max_battles
+Galarian Expedition,Expedição de Galar,event
+Sewaddle Community Day,Dia Comunitário de Sewaddle,community_day
+Galarian Expedition: Taken Over,Expedição de Galar: A Invasão,team_go_rocket
+Mega Mawile Raid Day,Dia de Reides com Mega Mawile,raid_day
+Halloween 2024,Dia das Bruxas 2024,event
+GO Bigger,Jogue Gigante,feature
+Festival of Lights 2024,Festival das luzes 2024,event
+Harvest Festival 2024,Festival da Colheita 2024,event
+Simply Groundbreaking,Escavando de Montão,event
+Pokémon GO Wild Area 2024: Fukuoka,Área Selvagem do Pokémon GO 2024: Fukuoka,in_person
+Max Out Finale,Força Max Finale,event
+Just My Cup of Tea,Meu Chazinho,event
+Gigantamax Lapras Max Battle Day,Dia de Batalhas Max: Lapras Gigamax,max_battles
+Max Monday,Segunda Max,max_battles
+Holiday 2024,Festas de Fim de Ano 2024,event
+Fidough Fetch,Pega · Fidough!,event
+Sprigatito Community Day,Dia Comunitário de Sprigatito,community_day
+Fashion Week 2025,Semana da Moda 2025,event
+Mega Gallade Raid Day,Dia de Reides de Mega Gallade,raid_day
+Fashion Week: Taken Over,Fashion Week: A Invasão,team_go_rocket
+Legendary Flight,Voo Lendário,max_battles
+Steeled Resolve 2025,Determinação de Aço 2025,event
+Gigantamax Kingler Max Battle Day,Dia de Batalhas Max: Kingler Gigamax,max_battles
+Small Yet Strong,Pequenos Poderosos,event
+Beloved Buddies,Amados Amigos,event
+Scattered to the Winds,De Vento em Pupa,event
+Pokémon GO Tour: Unova - New Taipei City,Pokémon GO Tour: Unova – Nova Taipé,go_tour
+Road to Unova,Caminho para Unova,go_tour
+Powerful Potential,Potencial Potente,event
+Fuecoco Community Day,Dia Comunitário de Fuecoco,community_day
+Festival of Colors 2025,Festival das Cores 2025,event
+Dynamax Raikou Max Battle Weekend,Fim de semana de batalhas com Raikou Dinamax,max_battles
+Deep Depths,Profundezas Profundas,event
+Bug Out 2025,Caça aos Insetos 2025,event
+Pokémon GO City Safari: Singapore,Safári urbano: Singapura,in_person
+Stunning Styles,Estilos Esplêndidos,event
+Mega Audino Raid Day,Dia de Reides com Mega Audino,raid_day
+Spring into Spring 2025,Evento de Páscoa 2025,event
+Pokémon Horizons: The Series Celebration Event 2025,Evento de celebração da série Pokémon: Horizontes 2025,event
+Gigantamax Snorlax Max Battle Day,Dia de Batalhas Max: Snorlax Gigamax,max_battles
+Sweet Discoveries,Doces Descobertas,event
+Dynamax Entei Max Battle Weekend,Fim de Semana de Batalhas Max: Entei Dinamax,max_battles
+Crown Clash,Duelo da Realeza,event
+Dynamax Suicune Max Battle Weekend,Fim de semana de Batalhas Max com Suicune Dinamax,max_battles
+Pawmi Community Day,Dia Comunitário de Pawmi,community_day
+Crown Clash: Taken Over,Duelo da Realeza: A Invasão,team_go_rocket
+Regigigas Shadow Raid Day,Dia de Reides Sombrosos: Regigigas,raid_day
+Final Strike: GO Battle Week,Ataque Decisivo: Semana de Batalhas GO,go_battle_league
+Gigantamax Machamp Max Battle Day,Dia de Batalhas Max: Machamp Gigamax,max_battles
+Pokémon GO Fest 2025: Osaka,Festival de Pokémon GO 2025: Osaka,go_fest
+Pokémon GO Fest 2025: Jersey City,Festival de Pokémon GO 2025: Jersey City,go_fest
+Pokémon GO Fest 2025: Paris,Festival de Pokémon GO 2025: Paris,go_fest
+Yamper's Paw Prints,Pegadas de Yamper,event
+Pokémon GO Fest 2025: Global,Festival de Pokémon GO 2025: Global,go_fest
+9th Anniversary Party,Festa de 9º aniversário,event
+Ultra Unlock: Hisui Celebration,Ultrabônus: Celebração de Hisui,event
+Hisuian Lilligant Raid Day,Dia de Reides com Lilligant de Hisui,raid_day
+Water Festival 2025,Festival Aquático 2025,event
+Quaxly Community Day,Dia Comunitário de Quaxly,community_day
+Ultra Unlock: Steel and Scales,Ultrabônus: Aço e Escamas,event
+Dynamax Latias and Dynamax Latios Max Battle Weekend,Fim de semana de Batalhas Max com Latias Dinamax e Latios Dinamax,max_battles
+Adventure Week 2025,Semana de Aventuras 2025,event
+Gigantamax Butterfree Max Battle Day,Dia de Batalhas Max: Butterfree Gigamax,max_battles
+Goal Time with Pikachu,Hora do Gol com Pikachu,event
+Cozy Companions,Companhias Aconchegantes,event
+Delightful Days: Taken Over,Dias Deslumbrantes: A Invasão,team_go_rocket
+Dark Sky Emergence,Surgimento no Céu Sombrio,in_person
+Sunkissed Shores,Litoral Ensolarado,event
+Mega Sharpedo Raid Day,Dia de Reides: Mega Sharpedo,raid_day
+Pokémon Concierge Celebration Event,Evento de Celebração de A Concierge Pokémon,event
+Psychic Spectacular: Taken Over,Espetáculo Psíquico: A Invasão,team_go_rocket
+Groudon Shadow Raid Weekend,Fim de Semana de Reides Sombrosos com Groudon,raid_day
+Completely Normal,Completamente Normal,event
+Mega Camerupt Raid Day,Dia de Reides com Mega Camerupt,raid_day
+Steel Skyline,Horizonte de Aço,event
+Mega Metagross Raid Day,Dia de Reides com Mega Metagross,raid_day
+Harvest Festival 2025,Festival da Colheita 2025,event
+Halloween 2025,Dia das Bruxas 2025,event
+Gigantamax Garbodor Max Battle Day,Dia de Batalhas Max com Garbodor Gigamax,max_battles
+Enchanted Hollow,Clareira Encantada,event
+Pokémon GO Wild Area 2025: Nagasaki,Área Selvagem do Pokémon GO 2025: Nagasaki,in_person
+High Voltage,Alta Voltagem,event
+Dynamax Eevee Max Battle Weekend,Fim de Semana de Batalhas Max: Eevee Dinamax,max_battles
+Final Justice,Golpe Final,event
+Dynamax Lugia Max Battle Weekend,Fim de Semana de Batalhas Max: Lugia Dinamax,max_battles
+Pikipek Community Day,Dia Comunitário de Pikipek,community_day
+Journey to Paldea,Jornada para Paldea,event
+Well Armed,Da Guarda ao Gancho,event
+Holiday 2025,Festas de fim de ano 2025,event
+Pinch Perfect,Pinça Perfeita,event
+High Zaptitude,Aptidão Eletrizante,event
+Grookey Community Day,Dia Comunitário de Grookey,community_day
+Precious Pals,Parceiros Preciosos,event
+Precious Pals: Taken Over,Parceiros Preciosos: A Invasão,team_go_rocket
+Into the Depths,Nas Profundezas,event
+Dynamax Ho-Oh Max Battle Weekend,Fim de Semana de Batalhas Max: Ho-Oh Dinamax,max_battles
+Carnival of Flamigo,Carnaval de Flamigo,event
+Therian Forme Enamorus Raid Day,Dia de Reides com a Forma Therian de Enamorus,raid_day
+Gigantamax Meowth Max Battle Day,Dia de Batalhas Max: Meowth Gigamax,max_battles
+Pokémon GO Tour: Kalos - Tainan,Pokémon GO Tour: Kalos – Tainan,go_tour
+Road to Kalos,Caminho para Kalos,go_tour
+Memories in Motion,Memórias em Movimento,season
+Pokémon 30th Anniversary,Aniversário de 30 anos de Pokémon,event
+Pokémon Pokopia Celebration Event,Evento de Celebração do Pokémon Pokopia,event
+Scorbunny Community Day,Dia Comunitário de Scorbunny,community_day
+Bug Out 2026,Caça aos Insetos 2026,event
+Gigantamax Pikachu Max Battle Day,Dia de Batalhas Max: Pikachu Gigamax,max_battles
+A Shockingly Good Time,Momentos Eletrizantes,event
+2026 Nippon Professional Baseball,Nippon Professional Baseball 2026,in_person
+Sustainability Week 2026,Semana da sustentabilidade 2026,event
+Steeled Resolve 2026,Determinação de Aço 2026,event
+Steeled Resolve: Taken Over,Determinação de Aço: A Invasão,team_go_rocket
+Spring Marathon,Maratona das Flores,event
+Pokémon Fossil Museum - Chicago,Museu de Fósseis Pokémon – Chicago,in_person
+Falinks Super Mega Raid Day,Dia de Super Megarreides: Falinks,raid_day
+Pokémon GO Fest 2026: Tokyo,Festival de Pokémon GO 2026: Tóquio,go_fest
+Pokémon GO Fest 2026: Chicago,Festival de Pokémon GO 2026: Chicago,go_fest
+Spark's Caretaking Quest,Missão de Proteção do Spark,event
+Pokémon GO Fest 2026: Copenhagen,Festival de Pokémon GO 2026: Copenhague,go_fest
+Flying Taxi,Táxi Aéreo,event
+Flying Taxi: Taken Over,Táxi Aéreo: A Invasão,team_go_rocket
+Skarmory Super Mega Raid Day,Dia de Super Megarreides de Skarmory,raid_day
+10th Anniversary Party,Festa de 10º aniversário,event
+Sobble Community Day,Dia Comunitário de Sobble,community_day
+Raichu Super Mega Raid Day,Dia de Super Megarreides: Raichu,raid_day
+Ultra Unlock: 10th Anniversary Edition,Ultrabônus: Edição de 10º Aniversário,event
+Gigantamax Rillaboom Max Battle Day,Dia de Batalhas Max: Rillaboom Gigamax,max_battles
+Summer Marathon: Arctic Embers,Maratona do Sol: Brasas Árticas,event
+Nickit Community Day,Dia Comunitário de Nickit,community_day
+Ultra Unlock: Water Festival,Ultrabônus: Festival Aquático,event
+Ultra Unlock: Starmie Super Mega Raid Day,Ultrabônus: Dia de Super Megarreides: Starmie,raid_day
+PokémonXP & 2026 Pokémon World Championships,PokémonXP e Campeonato Mundial Pokémon 2026,event
+Mega Squads,Megaesquadrões,event
+PokéXciting!,PokéXciting!,in_person
+Pokémon Horizons: The Series Celebration Event 2026,Evento de celebração da série Pokémon: Horizontes 2026,event
+Pikachu's Autumn Excursion 2026,Passeio de Outono do Pikachu 2026,in_person
+Staraptor Super Mega Raid Day,Dia de Super Megarreides: Staraptor,raid_day
+Harvest Festival: Applin Picking,Festival da Colheita: Pomar de Applin,event
+Harvest Festival: Taken Over,Festival da Colheita: A Invasão,team_go_rocket
+Gigantamax Cinderace Max Battle Day,Dia de Batalhas Max: Cinderace Gigamax,max_battles
+World Space Week 2026,Semana Mundial do Espaço 2026,event
+Fall Marathon: Buddy Trek,Maratona das Folhas: Caminhada Companheira,event
+Orionids Minior Shower,Chuva de Minior: Oriônidas,event
+Uxie · Mesprit · Azelf Max Battle Day,Dia de Batalhas Max: Uxie · Mesprit · Azelf,max_battles
+Halloween 2026,Dia das Bruxas 2026,event
+Chandelure Super Mega Raid Day,Dia de Super Megarreides: Chandelure,raid_day
+Pokémon GO Wild Area 2026: Sendai • Tohoku,Área Selvagem do Pokémon GO 2026: Sendai • Tohoku,in_person
+Into the Wild 2026,Natureza Selvagem 2026,event
+Leonids Minior Shower,Chuva de Minior: Leônidas,event
+Dynamax Trails,Trilhas Dinamax,event
+Clefable Super Mega Raid Day,Dia de Super Megarreides: Clefable,raid_day
+Tropical Paradise,Paraíso Tropical,event
+Gigantamax Inteleon Max Battle Day,Dia de Batalhas Max: Inteleon Gigamax,max_battles
+Geminids Minior Shower,Chuva de Minior: Gemínidas,event
+Winter Holiday 2026,Festas de fim de ano 2026,event
+Winter Marathon: Warming Up,Maratona do Gelo: Aquecimento,event
+Froslass Super Mega Raid Day,Dia de Super Megarreides: Froslass,raid_day
+Pokémon GO Tour: Alola - Kaohsiung,Pokémon GO Tour: Alola – Kaohsiung,go_tour
+Pokémon GO Tour: Alola - Global,Pokémon GO Tour: Alola – Global,go_tour
