@@ -2206,6 +2206,10 @@ ID,Column,Date,Event
 0292,Brilhante,01/10/2022,October 2022 Research Breakthrough
 0790,Estreia,05/10/2022,Evolving Stars
 0716,Brilhante,08/10/2022,5-Star Raids
+0025-00-00-037,Brilhante,14/10/2022,Pokémon GO Safari Zone New Taipei City 2022
+0025-00-00-037,Estreia,14/10/2022,Pokémon GO Safari Zone New Taipei City 2022
+0025-00-00-038,Brilhante,14/10/2022,Pokémon GO Safari Zone New Taipei City 2022
+0025-00-00-038,Estreia,14/10/2022,Pokémon GO Safari Zone New Taipei City 2022
 0755,Estreia,14/10/2022,Festival of Lights 2022
 0756,Estreia,14/10/2022,Festival of Lights 2022
 0607,Brilhante,15/10/2022,Litwick Community Day
@@ -2217,10 +2221,6 @@ ID,Column,Date,Event
 0714,Brilhante,20/10/2022,Halloween 2022
 0715,Brilhante,20/10/2022,Halloween 2022
 0867,Brilhante,20/10/2022,Halloween 2022
-0025-00-00-037,Brilhante,21/10/2022,Pokémon GO Safari Zone New Taipei City 2022
-0025-00-00-037,Estreia,21/10/2022,Pokémon GO Safari Zone New Taipei City 2022
-0025-00-00-038,Brilhante,21/10/2022,Pokémon GO Safari Zone New Taipei City 2022
-0025-00-00-038,Estreia,21/10/2022,Pokémon GO Safari Zone New Taipei City 2022
 0456,Brilhante,21/10/2022,Pokémon GO Safari Zone New Taipei City 2022
 0457,Brilhante,21/10/2022,Pokémon GO Safari Zone New Taipei City 2022
 0037-00-00-01,Brilhante,27/10/2022,Halloween 2022
@@ -2263,6 +2263,10 @@ ID,Column,Date,Event
 0477-00-00-01,Estreia,01/11/2022,Día de Muertos 2022
 0799,Estreia,08/11/2022,5-Star Raids
 0446,Brilhante,09/11/2022,Greedy Gluttons
+0025-00-00-039,Brilhante,11/11/2022,Pokémon GO Safari Zone Singapore
+0025-00-00-039,Estreia,11/11/2022,Pokémon GO Safari Zone Singapore
+0025-00-00-040,Brilhante,11/11/2022,Pokémon GO Safari Zone Singapore
+0025-00-00-040,Estreia,11/11/2022,Pokémon GO Safari Zone Singapore
 0901,Brilhante,12/11/2022,Teddiursa Community Day
 0901,Estreia,12/11/2022,Teddiursa Community Day
 0901,Sombroso,12/11/2022,Teddiursa Community Day
@@ -2283,10 +2287,6 @@ ID,Column,Date,Event
 0623,Sombroso,14/11/2022,Greedy Gluttons
 0624,Brilhante,14/11/2022,Greedy Gluttons
 0625,Brilhante,14/11/2022,Greedy Gluttons
-0025-00-00-039,Brilhante,18/11/2022,Pokémon GO Safari Zone Singapore
-0025-00-00-039,Estreia,18/11/2022,Pokémon GO Safari Zone Singapore
-0025-00-00-040,Brilhante,18/11/2022,Pokémon GO Safari Zone Singapore
-0025-00-00-040,Estreia,18/11/2022,Pokémon GO Safari Zone Singapore
 0509,Brilhante,18/11/2022,Pokémon GO Safari Zone Singapore
 0510,Brilhante,18/11/2022,Pokémon GO Safari Zone Singapore
 0791,Estreia,23/11/2022,Astral Eclipse
@@ -2531,10 +2531,10 @@ ID,Column,Date,Event
 0302M,Estreia,29/06/2023,Dark Flames
 0776,Brilhante,29/06/2023,Dark Flames
 0776,Estreia,29/06/2023,Dark Flames
-0008-00-00-02,Brilhante,09/07/2023,7th Anniversary Party
-0008-00-00-02,Estreia,09/07/2023,7th Anniversary Party
-0009-00-00-02,Brilhante,09/07/2023,7th Anniversary Party
-0009-00-00-02,Estreia,09/07/2023,7th Anniversary Party
+0008-00-00-02,Brilhante,06/07/2023,7th Anniversary Party
+0008-00-00-02,Estreia,06/07/2023,7th Anniversary Party
+0009-00-00-02,Brilhante,06/07/2023,7th Anniversary Party
+0009-00-00-02,Estreia,06/07/2023,7th Anniversary Party
 0143-00-00-02,Brilhante,14/07/2023,Catching Some Z's
 0143-00-00-02,Estreia,14/07/2023,Catching Some Z's
 0775,Estreia,15/07/2023,Catching Some Z's
@@ -2803,14 +2803,14 @@ ID,Column,Date,Event
 0741-00-03,Brilhante,13/02/2024,Carnival of Love
 0741-00-04,Brilhante,13/02/2024,Carnival of Love
 0905-00-01,Estreia,14/02/2024,Carnival of Love
-0025-00-00-056,Brilhante,17/02/2024,Pokémon GO Tour: Sinnoh - Los Angeles
-0025-00-00-056,Estreia,17/02/2024,Pokémon GO Tour: Sinnoh - Los Angeles
-0025-00-00-057,Brilhante,17/02/2024,Pokémon GO Tour: Sinnoh - Los Angeles
-0025-00-00-057,Estreia,17/02/2024,Pokémon GO Tour: Sinnoh - Los Angeles
-0025-00-00-058,Brilhante,17/02/2024,Pokémon GO Tour: Sinnoh - Los Angeles
-0025-00-00-058,Estreia,17/02/2024,Pokémon GO Tour: Sinnoh - Los Angeles
-0025-00-00-059,Brilhante,17/02/2024,Pokémon GO Tour: Sinnoh - Los Angeles
-0025-00-00-059,Estreia,17/02/2024,Pokémon GO Tour: Sinnoh - Los Angeles
+0025-00-00-056,Brilhante,16/02/2024,Pokémon GO Tour: Sinnoh - Los Angeles
+0025-00-00-056,Estreia,16/02/2024,Pokémon GO Tour: Sinnoh - Los Angeles
+0025-00-00-057,Brilhante,16/02/2024,Pokémon GO Tour: Sinnoh - Los Angeles
+0025-00-00-057,Estreia,16/02/2024,Pokémon GO Tour: Sinnoh - Los Angeles
+0025-00-00-058,Brilhante,16/02/2024,Pokémon GO Tour: Sinnoh - Los Angeles
+0025-00-00-058,Estreia,16/02/2024,Pokémon GO Tour: Sinnoh - Los Angeles
+0025-00-00-059,Brilhante,16/02/2024,Pokémon GO Tour: Sinnoh - Los Angeles
+0025-00-00-059,Estreia,16/02/2024,Pokémon GO Tour: Sinnoh - Los Angeles
 0100-01,Brilhante,17/02/2024,Pokémon GO Tour: Sinnoh - Los Angeles
 0101-01,Brilhante,17/02/2024,Pokémon GO Tour: Sinnoh - Los Angeles
 0211-01,Brilhante,17/02/2024,Pokémon GO Tour: Sinnoh - Los Angeles
@@ -3485,10 +3485,10 @@ ID,Column,Date,Event
 0738,Sombroso,11/08/2025,Delightful Days: Taken Over
 0757,Brilhante,11/08/2025,Delightful Days: Taken Over
 0758,Brilhante,11/08/2025,Delightful Days: Taken Over
+0025-00-00-080,Brilhante,15/08/2025,2025 Pokémon World Championships
+0025-00-00-080,Estreia,15/08/2025,2025 Pokémon World Championships
 0382,Sombroso Brilhante,16/08/2025,Delightful Days: Taken Over
 0890,Estreia,17/08/2025,Dark Sky Emergence
-0025-00-00-080,Brilhante,25/08/2025,Sunkissed Shores
-0025-00-00-080,Estreia,25/08/2025,Sunkissed Shores
 0977,Brilhante,25/08/2025,Sunkissed Shores
 0977,Estreia,25/08/2025,Sunkissed Shores
 0319M,Brilhante,07/09/2025,Mega Sharpedo Raid Day
@@ -3539,32 +3539,32 @@ ID,Column,Date,Event
 0762,Dinamax Brilhante,13/10/2025,Harvest Festival 2025
 0763,Dinamax,13/10/2025,Harvest Festival 2025
 0763,Dinamax Brilhante,13/10/2025,Harvest Festival 2025
+0216-00-00-01,Brilhante,21/10/2025,Halloween 2025
+0216-00-00-01,Estreia,21/10/2025,Halloween 2025
+0217-00-00-01,Brilhante,21/10/2025,Halloween 2025
+0217-00-00-01,Estreia,21/10/2025,Halloween 2025
 0562,Sombroso,21/10/2025,Halloween 2025
 0563,Sombroso,21/10/2025,Halloween 2025
 0708,Sombroso,21/10/2025,Halloween 2025
 0709,Sombroso,21/10/2025,Halloween 2025
+0714-00-00-01,Brilhante,21/10/2025,Halloween 2025
+0714-00-00-01,Estreia,21/10/2025,Halloween 2025
+0715-00-00-01,Brilhante,21/10/2025,Halloween 2025
+0715-00-00-01,Estreia,21/10/2025,Halloween 2025
 0854-00-01,Brilhante,21/10/2025,Halloween 2025
 0854-00-02,Brilhante,21/10/2025,Halloween 2025
 0855-00-01,Brilhante,21/10/2025,Halloween 2025
 0855-00-02,Brilhante,21/10/2025,Halloween 2025
+0901-00-00-01,Brilhante,21/10/2025,Halloween 2025
+0901-00-00-01,Estreia,21/10/2025,Halloween 2025
 1012-00-01,Estreia,21/10/2025,Halloween 2025
 1012-00-02,Estreia,21/10/2025,Halloween 2025
 1013-00-01,Estreia,21/10/2025,Halloween 2025
 1013-00-02,Estreia,21/10/2025,Halloween 2025
-0216-00-00-01,Brilhante,27/10/2025,Halloween 2025
-0216-00-00-01,Estreia,27/10/2025,Halloween 2025
-0217-00-00-01,Brilhante,27/10/2025,Halloween 2025
-0217-00-00-01,Estreia,27/10/2025,Halloween 2025
 0527,Dinamax,27/10/2025,Halloween 2025
 0527,Dinamax Brilhante,27/10/2025,Halloween 2025
 0528,Dinamax,27/10/2025,Halloween 2025
 0528,Dinamax Brilhante,27/10/2025,Halloween 2025
-0714-00-00-01,Brilhante,27/10/2025,Halloween 2025
-0714-00-00-01,Estreia,27/10/2025,Halloween 2025
-0715-00-00-01,Brilhante,27/10/2025,Halloween 2025
-0715-00-00-01,Estreia,27/10/2025,Halloween 2025
-0901-00-00-01,Brilhante,27/10/2025,Halloween 2025
-0901-00-00-01,Estreia,27/10/2025,Halloween 2025
 0569G,Brilhante,01/11/2025,Gigantamax Garbodor Max Battle Day
 0569G,Estreia,01/11/2025,Gigantamax Garbodor Max Battle Day
 0381,Sombroso Brilhante,02/11/2025,Shadow Raids
